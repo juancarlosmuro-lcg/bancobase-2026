@@ -1086,12 +1086,6 @@ section.sec.dark ol.fts a{color:var(--lime)}
 .rs-n{flex:none;width:30px;height:30px;border-radius:9px;background:var(--green-200);color:var(--green-900);
   display:grid;place-items:center;font-weight:800;font-size:15px}
 .rs-b{min-width:0}
-.rs-k3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.rs-k3 > div{border-left:2px solid var(--green-400);padding:2px 0 2px 10px}
-.rs-k3 b{display:block;font-size:24px;font-weight:300;line-height:1;color:var(--neutral-0);letter-spacing:-.02em}
-.rs-k3 b sup{font-size:12px;font-weight:600;color:var(--green-200);margin-left:2px}
-.rs-k3 span{display:block;margin-top:6px;font-size:11.5px;line-height:1.35;color:var(--green-100)}
-.rs-k3 em{display:block;margin-top:4px;font-style:normal;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--green-300)}
 .rs-op,.rs-pp{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px;counter-reset:op}
 .rs-pp{margin-top:0}
 .rs-op li{counter-increment:op;display:flex;gap:10px;align-items:baseline;font-size:13px;line-height:1.4;color:var(--green-100)}
@@ -1103,19 +1097,6 @@ section.sec.dark ol.fts a{color:var(--lime)}
 .rs-pp li .num{grid-row:span 2;font-size:11px;font-weight:800;color:#3B1F0B;background:#F2B45C;border-radius:6px;height:20px;display:grid;place-items:center;margin-top:1px}
 .rs-pp li b{font-weight:600;color:var(--neutral-0)}
 .rs-pp li small{font-size:10.5px;letter-spacing:.06em;color:var(--green-300)}
-.rs-cxg{display:grid;grid-template-columns:34px repeat(var(--nc,4),minmax(0,1fr));gap:4px 6px;align-items:center}
-.rs-cxg .h{font-size:9.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--green-200);text-align:center;line-height:1.2;padding-bottom:3px}
-.rs-cxg .r{font-size:11px;font-weight:800;color:#F2B45C}
-.rs-cxg .c{height:18px;border-radius:5px;background:rgba(255,255,255,.04);display:grid;place-items:center}
-.rs-cxg .c i{width:9px;height:9px;border-radius:50%}
-.rs-cxg .c.on{background:rgba(201,226,101,.16)}
-.rs-cxg .c.on i{background:var(--lime)}
-.rs-cxg .c.ap i{border:2px solid var(--green-300)}
-.rs-lg{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:11px;color:var(--green-200)}
-.rs-lg span{display:inline-flex;align-items:center;gap:6px}
-.rs-lg i{width:9px;height:9px;border-radius:50%;display:inline-block}
-.rs-lg i.on{background:var(--lime)} .rs-lg i.ap{border:2px solid var(--green-300)}
-.rs-lg b{margin-left:auto;font-size:18px;font-weight:300;color:var(--neutral-0)}
 .rs-cs3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .rs-cs{background:rgba(255,255,255,.06);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}
 .rs-cs .lg{background:var(--neutral-0);border-radius:8px;height:38px;display:grid;place-items:center;padding:4px 8px}
@@ -1198,12 +1179,9 @@ table.cx tbody tr:last-child > *{border-bottom:0}
   .pl-list{grid-template-columns:1fr}
 }
 @media(max-width:620px){
-  .rs-k3{grid-template-columns:1fr}
   .rs-cs3{grid-template-columns:1fr}
   .rs-cs{flex-direction:row;align-items:center}
   .rs-cs .lg{width:96px;flex:none}
-  .rs-cxg{grid-template-columns:26px repeat(var(--nc,4),minmax(0,1fr));gap:4px}
-  .rs-cxg .h{font-size:8px;letter-spacing:0;overflow-wrap:anywhere;hyphens:auto}
   nav.idx{grid-template-columns:1fr}
   .pv-n{width:50px;height:50px;font-size:26px}
   .pp{grid-template-columns:1fr}
@@ -1212,6 +1190,44 @@ table.cx tbody tr:last-child > *{border-bottom:0}
   .pl dl{grid-template-columns:1fr;gap:2px}
   .pl dd{margin-bottom:8px}
 }
+#hub{padding-top:24px}
+.cpn-hero{margin-top:22px;align-items:start}
+.hub-eyebrow{margin-top:0}
+.hub-std{margin-top:10px;font-size:clamp(16px,1.42vw,19px);line-height:1.45;max-width:64ch}
+.rs-list{margin-top:18px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rs{display:flex;flex-direction:column;gap:10px;padding:13px 15px 14px;grid-template-columns:none;border-radius:14px}
+.rs-h{align-items:center;gap:10px}
+.rs-h b{font-size:13.5px}
+.rs-n{width:24px;height:24px;border-radius:7px;font-size:13px}
+.rs-op,.rs-pp,.rs-pl{list-style:none;margin:0;padding:0;display:grid;gap:5px;counter-reset:op}
+.rs-op li{font-size:12.5px;line-height:1.35}
+.rs-op li::before{width:18px;height:18px;font-size:10px}
+.rs-op li span{font-size:10px}
+.rs-pp li,.rs-pl li{display:flex;gap:8px;align-items:baseline;font-size:12.5px;line-height:1.35;color:var(--green-100)}
+.rs-pp li .num,.rs-pl li .num{flex:none;grid-row:auto;height:auto;display:inline-block;margin:0;padding:1px 6px;border-radius:5px;font-size:10px;font-weight:800}
+.rs-pp li .num{background:#F2B45C;color:#3B1F0B}
+.rs-pl li .num{background:var(--lime);color:var(--green-900)}
+.rs-pp li b,.rs-pl li b{flex:1;font-weight:600;color:var(--neutral-0)}
+.rs-pl li small{flex:none;font-size:9.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green-200);
+  border:1px solid rgba(186,244,233,.35);border-radius:999px;padding:1px 7px}
+li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);padding-left:2px}
+.rs-op li.rs-mas{counter-increment:none}
+.rs-op li.rs-mas::before{content:none}
+.rs-cs3{gap:8px}
+.rs-cs{background:none;border-radius:0;padding:0;gap:6px;align-items:flex-start}
+.rs-cs .lg{background:none;border-radius:0;height:26px;padding:0;place-items:center start}
+.rs-cs .lg img{max-height:24px;max-width:100%;filter:brightness(0) invert(1)}
+.rs-cs b{font-size:20px}
+.rs-cr{margin-top:auto;font-size:11px}
+.idx-h{margin-top:40px}
+.card-i{min-height:0;padding:14px 16px 13px}
+.card-i .n{font-size:18px}
+.card-i .t{margin-top:4px;font-size:15.5px}
+.card-i .k{padding-top:10px}
+@media(max-width:1000px){.cpn-hero{margin-top:18px}}
+@media(max-width:720px){.rs-list{grid-template-columns:1fr}}
+@media(max-width:620px){.rs-cs3{grid-template-columns:repeat(3,minmax(0,1fr))}.rs-cs{flex-direction:column;align-items:flex-start}.rs-cs .lg{width:auto}}
+@media(max-width:560px){#hub{padding-top:18px}.rs-pl li small{display:none}}
 
 </style>
 </head>
@@ -1244,37 +1260,28 @@ table.cx tbody tr:last-child > *{border-bottom:0}
 
           <div class="rs">
             <div class="rs-h"><span class="rs-n num">1</span><b>Estatus y oportunidades de su industria</b></div>
-            <div class="rs-b">
-              <div class="rs-k3">
-                <div><b class="num">8.17<sup>%</sup></b><span>Participación en divisas del sector privado, 12 meses a septiembre de 2026</span><em>Red Financiera · 2 nov 2026</em></div>
-                <div><b class="num">$2,000<sup>M</sup></b><span>Inversión declarada en tecnología y talento de 2026 a 2030</span><em>BASE Day · feb 2026</em></div>
-                <div><b class="num">−15<sup>%</sup></b><span>Margen financiero de 2025 por tasas, con el negocio principal 11 % arriba</span><em>BASE Day · feb 2026</em></div>
-              </div>
-              <ol class="rs-op">
-                <li><b>El mercado cambiario empresarial perdió tres jugadores desde octubre de 2025</b><span>1.3</span></li>
-                <li><b>Exportaciones de 389,723 millones de dólares en el primer semestre de 2026, 24.62 % arriba</b><span>1.2</span></li>
-                <li><b>Una sola relación de divisas, pagos y crédito frente al banco universal</b><span>1.6</span></li>
-                <li><b>De 8.17 % a la meta de 10 % del mercado de divisas al 2028</b><span>1.6</span></li>
-              </ol>
-            </div>
+            <ol class="rs-op">
+              <li><b>Tres competidores menos en divisas</b><span>1.3</span></li>
+              <li><b>Exportaciones 24.62 % arriba en el semestre</b><span>1.2</span></li>
+              <li><b>De 8.17 % a 10 % del mercado de divisas</b><span>1.6</span></li>
+              <li><b>Divisas, pagos y crédito en una sola relación</b><span>1.6</span></li>
+            </ol>
           </div>
 
           <div class="rs">
             <div class="rs-h"><span class="rs-n num">2</span><b>Pain points identificados</b></div>
-            <div class="rs-b"><ol class="rs-pp" id="rsPP"></ol></div>
+            <ol class="rs-pp" id="rsPP"></ol>
           </div>
 
           <div class="rs">
             <div class="rs-h"><span class="rs-n num">3</span><b>Palancas de valor</b></div>
-            <div class="rs-b" id="rsCx"></div>
+            <ol class="rs-pl" id="rsCx"></ol>
           </div>
 
           <div class="rs">
             <div class="rs-h"><span class="rs-n num">4</span><b>Experiencia en su industria y casos de éxito</b></div>
-            <div class="rs-b">
-              <div class="rs-cs3" id="rsCs"></div>
-              <p class="rs-cr"><b class="num">5:1</b> promedio histórico de retorno · <b class="num">+5,000</b> proyectos implementados · retorno mínimo de <b class="num">1:1</b> garantizado por contrato</p>
-            </div>
+            <div class="rs-cs3" id="rsCs"></div>
+            <p class="rs-cr"><b class="num">5:1</b> retorno promedio · <b class="num">+5,000</b> proyectos · <b class="num">1:1</b> garantizado</p>
           </div>
 
         </div>
@@ -1633,7 +1640,7 @@ table.cx tbody tr:last-child > *{border-bottom:0}
 
 <div class="pp-list mt32">
 
-<article class="pp">
+<article class="pp" data-corto="Contribución por cliente sin consolidar">
 <div class="pp-id num">P1</div>
 <div class="pp-b">
 <span class="pp-k">Divisas, instrumentos y crédito · Rentabilidad</span>
@@ -1643,7 +1650,7 @@ table.cx tbody tr:last-child > *{border-bottom:0}
 </div>
 <div class="pp-m"><b>Indicador que lo mide</b><span>Contribución por cliente con costo de servir asignado</span><b>Detalle en</b><span>2.2 · ficha 01 y 2.4 · pregunta 01</span></div>
 </article>
-<article class="pp">
+<article class="pp" data-corto="Diferencial cambiario sin banda común">
 <div class="pp-id num">P2</div>
 <div class="pp-b">
 <span class="pp-k">Mesa de cambios · Precio</span>
@@ -1653,7 +1660,7 @@ table.cx tbody tr:last-child > *{border-bottom:0}
 </div>
 <div class="pp-m"><b>Indicador que lo mide</b><span>Dispersión del diferencial otorgado por asesor, plaza y cruce</span><b>Detalle en</b><span>2.2 · ficha 02 y 2.4 · preguntas 02 y 03</span></div>
 </article>
-<article class="pp">
+<article class="pp" data-corto="Expediente que frena la meta de clientes">
 <div class="pp-id num">P3</div>
 <div class="pp-b">
 <span class="pp-k">Alta de cliente · Cumplimiento</span>
@@ -1663,7 +1670,7 @@ table.cx tbody tr:last-child > *{border-bottom:0}
 </div>
 <div class="pp-m"><b>Indicador que lo mide</b><span>Tiempo total y horas de personal por alta y por revisión</span><b>Detalle en</b><span>2.2 · ficha 03 y 2.4 · pregunta 04</span></div>
 </article>
-<article class="pp">
+<article class="pp" data-corto="Capacidad de asesoría frente a 46 horas">
 <div class="pp-id num">P4</div>
 <div class="pp-b">
 <span class="pp-k">Red comercial · Capacidad</span>
@@ -1673,7 +1680,7 @@ table.cx tbody tr:last-child > *{border-bottom:0}
 </div>
 <div class="pp-m"><b>Indicador que lo mide</b><span>Clientes atendidos y horas de asesoría por asesor y por plaza</span><b>Detalle en</b><span>2.2 · ficha 04 y 2.4 · pregunta 06</span></div>
 </article>
-<article class="pp">
+<article class="pp" data-corto="Banca digital de tesorería aún en prueba">
 <div class="pp-id num">P5</div>
 <div class="pp-b">
 <span class="pp-k">Plataforma · Adopción</span>
@@ -1683,7 +1690,7 @@ table.cx tbody tr:last-child > *{border-bottom:0}
 </div>
 <div class="pp-m"><b>Indicador que lo mide</b><span>Operaciones cerradas en plataforma sobre el total, por segmento</span><b>Detalle en</b><span>2.2 · ficha 05 y 2.3</span></div>
 </article>
-<article class="pp">
+<article class="pp" data-corto="Crédito expuesto a la revisión del T-MEC">
 <div class="pp-id num">P6</div>
 <div class="pp-b">
 <span class="pp-k">Crédito empresarial · Cartera</span>
@@ -1812,15 +1819,15 @@ table.cx tbody tr:last-child > *{border-bottom:0}
 <section class="sec"><div class="wrap">
 <div class="eyebrow">3.1 · Cruce con los cuatro pilares</div>
 <h2 class="sh one" tabindex="-1">Estrategia y Operaciones <em>concentran cuatro de las seis palancas</em></h2>
-<p class="lede">Cada reto de la sección 2 se cruzó con los cuatro pilares de la Metodología de London Consulting Group México: Estrategia, Operaciones, Talento y Digitalización e IA. Donde el cruce produce una palanca de valor, la celda la nombra. La contribución por cliente ancla la primera palanca porque es la medida con la que se leen las otras cinco.</p>
+<p class="lede">Cada reto de la sección 2 se cruzó con los cuatro pilares de la Metodología de London Consulting Group México: Estrategia, Operaciones, Talento y Digital. Donde el cruce produce una palanca de valor, la celda la nombra. La contribución por cliente ancla la primera palanca porque es la medida con la que se leen las otras cinco.</p>
 
 <div class="cx-w mt32">
 <table class="cx">
-<thead><tr><th>Pain point</th><th>Estrategia</th><th>Operaciones</th><th>Talento</th><th>Digitalización e IA</th></tr></thead>
+<thead><tr><th>Pain point</th><th>Estrategia</th><th>Operaciones</th><th>Talento</th><th>Digital</th></tr></thead>
 <tbody>
 <tr data-pp="P1"><th><span class="num">P1</span>Contribución por cliente sin consolidar entre economías</th><td class="on" data-v="V1">Modelo de contribución por cliente</td><td></td><td></td><td class="ap">Tablero mensual de contribución</td></tr>
-<tr data-pp="P2"><th><span class="num">P2</span>Diferencial cambiario sin banda común entre asesores y plazas</th><td></td><td class="on" data-v="V2">Bandas de precio y criterio de excepción</td><td class="ap">Incentivo del asesor ligado a margen</td><td></td></tr>
-<tr data-pp="P3"><th><span class="num">P3</span>Expediente de alta que frena la meta de clientes</th><td></td><td class="on" data-v="V3">Flujo completo del expediente de alta</td><td></td><td class="ap">Captura y validación automatizadas</td></tr>
+<tr data-pp="P2"><th><span class="num">P2</span>Diferencial cambiario sin banda común entre asesores y plazas</th><td></td><td class="on" data-v="V2">Bandas de precio por segmento</td><td class="ap">Incentivo del asesor ligado a margen</td><td></td></tr>
+<tr data-pp="P3"><th><span class="num">P3</span>Expediente de alta que frena la meta de clientes</th><td></td><td class="on" data-v="V3">Expediente de alta rediseñado</td><td></td><td class="ap">Captura y validación automatizadas</td></tr>
 <tr data-pp="P4"><th><span class="num">P4</span>Capacidad de asesoría frente a la jornada de 46 horas</th><td></td><td class="ap">Segmentación del servicio por cliente</td><td class="on" data-v="V4">Capacidad de asesoría planeada por demanda</td><td></td></tr>
 <tr data-pp="P5"><th><span class="num">P5</span>Banca digital de tesorería todavía en prueba con clientes</th><td></td><td></td><td class="ap">Asesor como promotor de la plataforma</td><td class="on" data-v="V5">Adopción de la plataforma por segmento</td></tr>
 <tr data-pp="P6"><th><span class="num">P6</span>Colocación de crédito expuesta al T-MEC</th><td class="on" data-v="V6">Apetito de crédito por industria exportadora</td><td></td><td></td><td class="ap">Alertas tempranas de cartera</td></tr>
@@ -1873,7 +1880,7 @@ table.cx tbody tr:last-child > *{border-bottom:0}
 </dl>
 </article>
 <article class="pl" data-v="V5">
-<div class="pl-h"><span class="num">V5</span><span class="pl-pil">Digitalización e IA</span><span class="pl-pp">Atiende P5</span></div>
+<div class="pl-h"><span class="num">V5</span><span class="pl-pil">Digital</span><span class="pl-pp">Atiende P5</span></div>
 <h4>Adopción de la banca digital medida por segmento</h4>
 <p>La plataforma reduce el costo de servir solo si el cliente cierra operaciones en ella. Metas de adopción por segmento y el asesor como promotor convierten la inversión de 2026 en horas liberadas.</p>
 <dl>
@@ -2360,10 +2367,9 @@ var hub=el("hub"),view=el("view"),slot=el("slot"),idx=el("idx"),locN=el("locN"),
 SEC.forEach(function(s,i){
   var b=document.createElement("button");
   b.type="button"; b.className="card-i"+(s.id==="cta"?" cta":"");
-  var d=s.id==="cta"?((D.indice||{}).cta||"Del análisis al prediagnóstico, con la información de la compañía")
-        :s.ap.map(function(a){return a[2];}).join(" · ");
+  var d=s.id==="cta"?((D.indice||{}).cta||"Del análisis al prediagnóstico, con la información de la compañía"):"";
   var k=s.id==="cta"?"":'<span class="k">'+s.ap.length+' apartados</span>';
-  b.innerHTML='<span class="n">'+s.n+'</span><span class="t">'+s.t+'</span><span class="d">'+d+'</span>'+k;
+  b.innerHTML='<span class="n">'+s.n+'</span><span class="t">'+s.t+'</span>'+(d?'<span class="d">'+d+'</span>':'')+k;
   b.addEventListener("click",function(){go(i,true);});
   idx.appendChild(b);
 });
@@ -2371,35 +2377,41 @@ SEC.forEach(function(s,i){
 /* resúmenes de portada armados desde las plantillas */
 function tpl(id){ var t=el(id); return t?t.content:null; }
 function resumen(){
+  /* Portada 2.1: cada resumen muestra su top 3 (los tres primeros, que van ordenados por peso) y cuenta el resto. */
+  function mas(ol,n,txt){ if(n>0){ var li=document.createElement("li"); li.className="rs-mas"; li.textContent="+"+n+" "+txt; ol.appendChild(li);} }
+  var op=document.querySelector("#hub ol.rs-op");
+  if(op){ var lis=op.querySelectorAll("li:not(.rs-mas)");
+    Array.prototype.forEach.call(lis,function(li,i){ if(i>2) li.style.display="none"; });
+    mas(op,lis.length-3,(lis.length-3===1?"oportunidad más":"oportunidades más")+" en la sección 1");
+  }
   var T2=tpl("pp"), b2=el("rsPP");
   if(T2&&b2){ b2.innerHTML="";
-    Array.prototype.forEach.call(T2.querySelectorAll(".pp"),function(p){
-      var li=document.createElement("li"), k=p.querySelector(".pp-k");
-      li.innerHTML='<span class="num">'+p.querySelector(".pp-id").textContent+'</span><b>'+p.querySelector("h4").textContent+'</b>'+(k?'<small>'+k.textContent+'</small>':'');
+    var pp=T2.querySelectorAll(".pp");
+    Array.prototype.forEach.call(pp,function(p,i){ if(i>2) return;
+      var li=document.createElement("li"), t=p.getAttribute("data-corto")||p.querySelector("h4").textContent;
+      li.innerHTML='<span class="num">'+p.querySelector(".pp-id").textContent+'</span><b>'+t+'</b>';
       b2.appendChild(li);
     });
+    mas(b2,pp.length-3,(pp.length-3===1?"reto más":"retos más")+" en la sección 2");
   }
   var T3=tpl("cx"), b3=el("rsCx");
-  if(T3&&b3){
-    var heads=Array.prototype.map.call(T3.querySelectorAll(".cx thead th"),function(h){return h.textContent;}).slice(1);
-    var h='<div class="rs-cxg" style="--nc:'+heads.length+'"><span></span>'+heads.map(function(x){return '<span class="h">'+x+'</span>';}).join("");
-    Array.prototype.forEach.call(T3.querySelectorAll(".cx tbody tr"),function(tr){
-      h+='<span class="r num">'+tr.getAttribute("data-pp")+'</span>';
-      Array.prototype.forEach.call(tr.querySelectorAll("td"),function(td){
-        var c=td.classList.contains("on")?"on":(td.classList.contains("ap")?"ap":"");
-        h+='<span class="c '+c+'" title="'+(td.textContent||"").replace(/"/g,"&quot;")+'"><i></i></span>';
-      });
+  if(T3&&b3){ b3.innerHTML="";
+    var pl=T3.querySelectorAll(".pl");
+    Array.prototype.forEach.call(pl,function(p,i){ if(i>2) return;
+      var v=p.getAttribute("data-v"), c=T3.querySelector('td.on[data-v="'+v+'"]'), g=p.querySelector(".pl-pil");
+      var t=(c&&c.textContent.trim())||p.querySelector("h4").textContent;
+      var li=document.createElement("li");
+      li.innerHTML='<span class="num">'+v+'</span><b>'+t+'</b><small>'+(g?g.textContent:"")+'</small>';
+      b3.appendChild(li);
     });
-    var nv=T3.querySelectorAll(".pl").length;
-    h+='</div><div class="rs-lg"><span><i class="on"></i>Palanca principal</span><span><i class="ap"></i>Apoyo</span><b class="num">'+nv+'</b> palancas de valor</div>';
-    b3.innerHTML=h;
+    mas(b3,pl.length-3,(pl.length-3===1?"palanca más":"palancas más")+" en los cuatro pilares");
   }
   var T4=tpl("s13"), b4=el("rsCs");
   if(T4&&b4){ b4.innerHTML="";
-    Array.prototype.forEach.call(T4.querySelectorAll(".caso"),function(c){
-      var im=c.querySelector(".hd img"), r=c.querySelector(".roi"), ds=c.querySelector(".ds");
+    Array.prototype.forEach.call(T4.querySelectorAll(".caso"),function(c,i){ if(i>2) return;
+      var im=c.querySelector(".hd img"), r=c.querySelector(".roi");
       var d=document.createElement("div"); d.className="rs-cs";
-      d.innerHTML='<span class="lg"><img alt="'+(im?im.getAttribute("alt"):"")+'" src="'+(im?im.getAttribute("src"):"")+'"></span><b class="num">'+(r?r.innerHTML:"")+'</b><small>'+(ds?ds.textContent:"")+'</small>';
+      d.innerHTML='<span class="lg"><img alt="'+(im?im.getAttribute("alt"):"")+'" src="'+(im?im.getAttribute("src"):"")+'"></span><b class="num">'+(r?r.innerHTML:"")+'</b>';
       b4.appendChild(d);
     });
   }
