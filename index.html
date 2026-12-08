@@ -1298,6 +1298,11 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
   .pv-sub button{flex-direction:row;justify-content:flex-start;text-align:left;gap:12px;padding:0}
   .pv-sub button span{max-width:none}
 }
+.rs-kpi > b{font-size:40px;font-weight:300;min-width:34px;color:var(--lime)}
+.rs-kpi > span{font-size:12.5px;font-weight:600;color:var(--green-100)}
+.rs-kpi em{font-size:11px;letter-spacing:.12em;color:var(--neutral-0)}
+.rs-kpi i{font-style:normal;font-weight:800;color:var(--lime)}
+.rs-kpi .c{display:block}
 
 </style>
 </head>
@@ -1330,7 +1335,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
           <div class="rs rs1"><div class="rs-kpi"></div><ol class="rs-li" id="rsOp"></ol></div>
           <div class="rs rs2"><div class="rs-kpi"></div><ol class="rs-li" id="rsPP"></ol></div>
           <div class="rs rs3"><div class="rs-kpi"></div><ol class="rs-li" id="rsCx"></ol></div>
-          <div class="rs rs4"><div class="rs-kpi"><b class="num">5:1</b><span><em>4 · Experiencia y casos</em>retorno promedio de nuestros proyectos</span></div>
+          <div class="rs rs4"><div class="rs-kpi"><b class="num">4</b><span><em>Experiencia y casos</em><span class="c"><i class="num">5:1</i> retorno promedio de nuestros proyectos</span></span></div>
             <div class="rs-cs3" id="rsCs"></div>
             <p class="rs-cr"><b class="num">+5,000</b> proyectos · <b class="num">1:1</b> garantizado por contrato</p>
           </div>
@@ -2504,19 +2509,19 @@ SEC.forEach(function(s,i){
 /* resúmenes de portada armados desde las plantillas */
 function tpl(id){ var t=el(id); return t?t.content:null; }
 function resumen(){
-  /* Portada 2.2: cuatro cuadrantes en un solo panel. Cada uno abre con su cifra (cuántas oportunidades, retos, palancas;
-     el retorno en casos) y lista su top 3: los tres primeros de cada plantilla, que van ordenados por peso. */
-  function kpi(b,n,k,t){ var h=b.parentNode.querySelector(".rs-kpi"); if(h) h.innerHTML='<b class="num">'+n+'</b><span><em>'+k+'</em>'+t+'</span>'; }
+  /* Portada 2.2: cuatro cuadrantes en un solo panel. Cada uno abre con el número de la sección en grande, su nombre y su
+     conteo (oportunidades, retos, palancas; el retorno en casos), y lista su top 3: los tres primeros de cada plantilla, que van ordenados por peso. */
+  function kpi(b,sec,k,n,t){ var h=b.parentNode.querySelector(".rs-kpi"); if(h) h.innerHTML='<b class="num">'+sec+'</b><span><em>'+k+'</em><span class="c"><i class="num">'+n+'</i> '+t+'</span></span>'; }
   function lista(ol,nodos,fn){ ol.innerHTML=""; Array.prototype.forEach.call(nodos,function(x,i){ if(i>2) return; var li=document.createElement("li"); li.innerHTML=fn(x); ol.appendChild(li); }); }
   var corto=function(x){ return x.getAttribute("data-corto")||(x.querySelector("h4")||{}).textContent||""; };
   var T1=tpl("op"), b1=el("rsOp");
-  if(T1&&b1){ var op=T1.querySelectorAll(".op"); kpi(b1,op.length,"1 · Su industria",op.length===1?"oportunidad actual":"oportunidades actuales");
+  if(T1&&b1){ var op=T1.querySelectorAll(".op"); kpi(b1,"1","Su industria",op.length,op.length===1?"oportunidad actual":"oportunidades actuales");
     lista(b1,op,function(x){ return '<b>'+corto(x)+'</b>'; }); }
   var T2=tpl("pp"), b2=el("rsPP");
-  if(T2&&b2){ var pp=T2.querySelectorAll(".pp"); kpi(b2,pp.length,"2 · Pain points",pp.length===1?"reto identificado":"retos identificados");
+  if(T2&&b2){ var pp=T2.querySelectorAll(".pp"); kpi(b2,"2","Pain points",pp.length,pp.length===1?"reto identificado":"retos identificados");
     lista(b2,pp,function(x){ return '<b>'+corto(x)+'</b>'; }); }
   var T3=tpl("cx"), b3=el("rsCx");
-  if(T3&&b3){ var pl=T3.querySelectorAll(".pl"); kpi(b3,pl.length,"3 · Palancas de valor","palancas en los cuatro pilares");
+  if(T3&&b3){ var pl=T3.querySelectorAll(".pl"); kpi(b3,"3","Palancas de valor",pl.length,"palancas en los cuatro pilares");
     lista(b3,pl,function(x){ var v=x.getAttribute("data-v"), c=T3.querySelector('td.on[data-v="'+v+'"]'), g=x.querySelector(".pl-pil");
       return '<b>'+((c&&c.textContent.trim())||corto(x))+'</b><small>'+(g?g.textContent:"")+'</small>'; }); }
   var T4=tpl("s13"), b4=el("rsCs");
