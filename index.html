@@ -1324,26 +1324,24 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 .caso .vth.doc::after{content:"Ver caso";border:0;width:auto;height:auto;left:auto;top:auto;right:10px;bottom:10px;transform:none;filter:none;
   padding:5px 10px;border-radius:999px;background:rgba(4,48,43,.82);color:var(--neutral-0);font-size:11px;font-weight:800;line-height:1.2;letter-spacing:.04em}
 #hub .rs-kpi > b{width:34px;min-width:34px;flex:none}
-#hub .rs-li,#hub .rs4 .rs-cs3,#hub .rs-cr{margin-left:46px}
+#hub .rs-li,#hub .rs4 .rs-cs3,#hub .rs-cr{margin-left:0}
 #hub .rs4 .rs-cs3{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
 #hub .rs4 .rs-cs{flex:0 1 auto;min-width:0}
 #hub .rs4 .rs-cs .lg img{max-width:96px;max-height:20px}
-@media(min-width:1001px){
-  .cpn-hero > .cpn-card{align-self:end;display:flex;flex-direction:column;justify-content:space-between;padding:20px 24px 18px;overflow:hidden}
-  .cpn-hero > .cpn-card .cpn-link{margin:12px 0 10px}
-  .cpn-hero > .cpn-card .cpn-star{width:44px;height:44px}
-  .cpn-hero > .cpn-card .cpn-star img{width:38px;height:38px}
-  .cpn-hero > .cpn-card .cpn-title{font-size:25px}
-  .cpn-hero > .cpn-card .cpn-desc{margin-top:8px;font-size:12px;line-height:1.45}
-  .cpn-hero > .cpn-card .cpn-foot{margin-top:12px;padding-top:11px}
-}
 @media(max-width:620px){#hub .rs-li,#hub .rs4 .rs-cs3,#hub .rs-cr{margin-left:0}}
-#hub .rs4 .rs-cs3{width:calc(100% - 46px);max-width:252px;box-sizing:border-box}
+#hub .rs4 .rs-cs3{width:100%;max-width:300px;box-sizing:border-box}
 @media(max-width:620px){#hub .rs4 .rs-cs3{width:100%;max-width:none}}
 .caso{display:flex;flex-direction:column}
 .caso .vth{margin-top:auto;padding-top:0}
 .caso .vth + .acts{margin-top:16px}
 .caso ul{margin-bottom:18px}
+#hub .rs-kpi > b{width:auto;min-width:0}
+@media(min-width:1001px){
+  .cpn-hero > .cpn-card{align-self:end}
+  #hub .rs-list{grid-auto-rows:1fr}
+  #hub .rs{justify-content:center;gap:14px;padding:18px 22px}
+  #hub .rs-li{gap:8px}
+}
 
 </style>
 </head>
@@ -2326,7 +2324,10 @@ var TIT=[]; PIL.forEach(function(P){ P.ap.forEach(function(a){ if(a[1]) TIT.push
    como tarjeta de cierre de la portada, con el botón de WhatsApp. */
 /* 2.5 · la tarjeta de la Claude Partner Network mide lo mismo que el recuadro de las cuatro secciones y queda alineada con él */
 function altoCpn(){ var l=document.querySelector("#hub .rs-list"), c=document.querySelector("#hub .cpn-hero > .cpn-card");
-  if(!l||!c) return; c.style.height=""; if(window.innerWidth>1000) c.style.height=l.offsetHeight+"px"; }
+  if(!l||!c) return; c.style.height=""; l.style.minHeight="";
+  if(window.innerWidth<=1000) return;
+  var h=Math.max(c.offsetHeight,l.offsetHeight);   /* la tarjeta no se encoge: el recuadro crece hasta su alto */
+  l.style.minHeight=h+"px"; c.style.height=l.offsetHeight+"px"; }
 window.addEventListener("resize",altoCpn); window.addEventListener("load",altoCpn);
 /* 2.4 · la fecha de la portada es la del día en que se abre la pieza (8 de diciembre de 2026 queda solo como respaldo sin JavaScript). */
 (function(){ var M=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],
