@@ -1417,7 +1417,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 <section class="sec dark"><div class="wrap">
 <div class="eyebrow">1.1 · ¿Quién es Banco BASE?</div>
 <h2 class="sh one" tabindex="-1">Franquicia cambiaria, calificación mxA+ <em>y cuenta multidivisa</em></h2>
-<p class="lede">Antes de cualquier hipótesis conviene decir qué está demostrado. Todo lo de esta sección es público y está fechado. Ninguna propuesta posterior supone que falte algo que ya existe.</p>
+<p class="lede">Lo que Banco BASE ya tiene en operación, cada dato con su fuente pública y su fecha. Lo que se propone en las secciones siguientes parte de esta base.</p>
 <div class="g3 mt32">
 <div class="dk-card"><span class="idn num">22&nbsp;%</span><h4 style="margin-top:12px">Índice de capitalización y calificación</h4><p style="text-align:justify;hyphens:auto">A septiembre de 2026 el índice de capitalización (ICAP) fue de 22.27&nbsp;%, con activos de más de $213 mil millones, lugar 25 del sistema bancario según la CNBV, y utilidad operativa de $1,682 millones en nueve meses. S&amp;P subió la calificación a mxA+ el 26 de septiembre de 2026.</p><p class="src">Fuente 14 · Red Financiera, 2 de noviembre de 2026.</p></div>
 <div class="dk-card"><span class="idn num">6</span><h4 style="margin-top:12px">Cumplimiento como posición declarada</h4><p style="text-align:justify;hyphens:auto">La dirección general describe a la institución como pionera, hace una década, en la implementación de medidas contra el lavado de dinero bajo normativas internacionales. En julio de 2026 sumó su sexto banco corresponsal.</p><p class="src">Fuentes 10 y 12 · julio y octubre de 2026.</p></div>
@@ -1471,7 +1471,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 <div class="tl-i"><div class="dt">18 de febrero de 2026 · 40 aniversario</div><h4>Lorenzo Barrera Jaime encabeza Producto y Transformación</h4><p>El BASE Day reporta $5,100 millones de negocio principal (+11&nbsp;%), utilidad después de impuestos de $2,657 millones, margen financiero 15&nbsp;% menor, 1,500 colaboradores, más de 90 perfiles tecnológicos por incorporar y $500 millones destinados a 2026.</p></div>
 <div class="tl-i"><div class="dt">Julio a octubre de 2026</div><h4>Sexto corresponsal, banca digital en prueba y foco en la capital</h4><p>En julio, la institución suma su sexto banco corresponsal y prueba con clientes la banca digital de tesorería. El 26 de septiembre S&amp;P sube su calificación a mxA+. El 8 de octubre la dirección general describe la inversión como un conjunto de iniciativas, entre ellas IA agéntica, y confirma el foco en la Ciudad de México.</p></div>
 </div>
-<div class="blk-h one"><span class="k">Gobierno y decisión</span><h3>Estructura Organizacional <em>&amp; Modelo de Gobierno</em></h3><p>Mapa de interlocución ordenado por niveles y áreas, para ubicar en qué mesa se resuelve cada frente de este análisis y dónde se valida cada hipótesis. Se corrige en la primera sesión.</p></div>
+<div class="blk-h one"><span class="k">Gobierno y decisión</span><h3>Estructura Organizacional <em>&amp; Modelo de Gobierno</em></h3><p>Mapa de interlocución ordenado por niveles y áreas, para ubicar en qué mesa se resuelve y se valida cada frente de este análisis. Se corrige en la primera sesión.</p></div>
 <div class="og">
 <div class="og-lv"><span class="og-tag">Dirección general</span>
 <div class="og-n key"><div class="og-av">JE</div><b>Julio Escandón</b><span>Dirección general de Banco BASE</span><em>Dirección</em></div>
@@ -1871,7 +1871,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 </article>
 
 </div>
-<p class="note">Las palancas son hipótesis para dimensionar y validar en el prediagnóstico; ninguna lleva impacto cuantificado. La Investigación Comercial señaló el alta de clientes y la productividad de asesores como metas declaradas para 2026; esta lectura las confirma como palancas V3 y V4.</p>
+<p class="note">Cada palanca se dimensiona y se valida en el prediagnóstico; ninguna lleva impacto cuantificado. La Investigación Comercial señaló el alta de clientes y la productividad de asesores como metas declaradas para 2026; esta lectura las confirma como palancas V3 y V4.</p>
 </div></section>
 </template>
 <template id="s08">
@@ -2193,7 +2193,7 @@ window.DATOS={
       {id:"d", label:"Diferencial promedio cobrado", min:1, max:20, step:1, val:6, fmt:function(v){return LCG.fmt(v)+" centavos por dólar";}, hint:"Diferencial entre la referencia del momento y el precio dado al cliente."},
       {id:"c", label:"Cobertura de derivados", tipo:"segs", opciones:[["n","Sin coberturas"],["s","Con coberturas"]], val:"s",
        fmt:function(v){return v==="s"?"Con coberturas":"Sin coberturas";},
-       hint:function(st){return st.c==="s"?"Se cubre 40 % del volumen anual con un margen de 3 centavos por dólar cubierto. Son supuestos de ejemplo.":"El cliente no contrata coberturas, así que esta economía no aporta.";}},
+       hint:function(st){return st.c==="s"?"Se cubre 40 % del volumen anual con un margen de 3 centavos por dólar cubierto. Son valores de ejemplo.":"El cliente no contrata coberturas, así que esta economía no aporta.";}},
       {id:"s", label:"Saldo de crédito empresarial", min:0, max:200, step:5, val:30, fmt:function(v){return "$"+LCG.fmt(v)+" M MXN";}, hint:"Saldo promedio dispuesto durante el año."},
       {id:"m", label:"Margen neto del crédito", min:1, max:6, step:0.25, val:3, fmt:function(v){return LCG.fmt(v,2)+" % anual";}, hint:"Margen sobre el costo de fondeo, antes del costo de servir."},
       {id:"k", label:"Costo de servir al cliente", min:0.2, max:3, step:0.1, val:0.8, fmt:function(v){return "$"+LCG.fmt(v,1)+" M MXN";}, hint:"Asesor, cumplimiento y revisión periódica del expediente durante un año."}
@@ -2227,7 +2227,7 @@ window.DATOS={
         ]
       };
     },
-    fuente:"Las cuatro barras muestran los ingresos de divisas, derivados y crédito de un cliente, y su costo de servir. La contribución es la suma de las tres economías menos ese costo. Es aritmética con supuestos de ejemplo: el diferencial, el margen de la cobertura y el costo de servir reales se sustituyen con el core bancario, la bitácora de operaciones y el flujo de alta en el prediagnóstico."
+    fuente:"Las cuatro barras muestran los ingresos de divisas, derivados y crédito de un cliente, y su costo de servir. La contribución es la suma de las tres economías menos ese costo. Es aritmética con valores de ejemplo: el diferencial, el margen de la cobertura y el costo de servir reales se sustituyen con el core bancario, la bitácora de operaciones y el flujo de alta en el prediagnóstico."
   },
 
   simJ:{ n:18, h:50, t:6, c:22000, r:20,
@@ -2799,7 +2799,7 @@ function simJornada(v){
         {v:mill(rot),u:"MXN/año",s:fmt(pleg*st.r/100)+" reposiciones al año, a dos meses de sueldo cada una"}],
         barras:[{v:hire,t:mill(hire)+" MXN"},{v:ot,t:mill(ot)+" MXN"},{v:rot,t:mill(rot)+" MXN"}]};
     },
-    fuente:"Supuestos: personas equivalentes de tiempo completo = horas-persona por semana de todos los frentes ÷ jornada legal del año; mes de 4.33 semanas; tiempo extra pagado al doble sobre el costo por hora de una jornada de 48 horas; una reposición cuesta dos meses de sueldo. El número real de frentes, el costo por persona y la rotación se sustituyen con la nómina y los registros de asistencia en el prediagnóstico. La jornada legal es la publicada: 46 horas en 2027, 44 en 2028, 42 en 2029 y 40 en 2030."
+    fuente:"Parámetros de cálculo: personas equivalentes de tiempo completo = horas-persona por semana de todos los frentes ÷ jornada legal del año; mes de 4.33 semanas; tiempo extra pagado al doble sobre el costo por hora de una jornada de 48 horas; una reposición cuesta dos meses de sueldo. El número real de frentes, el costo por persona y la rotación se sustituyen con la nómina y los registros de asistencia en el prediagnóstico. La jornada legal es la publicada: 46 horas en 2027, 44 en 2028, 42 en 2029 y 40 en 2030."
   };
 }
 function initSims(){
@@ -2883,7 +2883,7 @@ function initAgents(){
   sel(0);
 }
 
-/* ============ 11 · acordeón de hipótesis ============ */
+/* ============ acordeón (s11, retirada en 2.4) ============ */
 function initAcc(){
   var box=el("hips"); if(!box) return;
   each(".acc",function(a){
