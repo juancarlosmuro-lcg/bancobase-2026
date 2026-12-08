@@ -1079,7 +1079,7 @@ section.sec.dark ol.fts a{color:var(--lime)}
 .hub-std{margin-top:18px;max-width:62ch;font-size:clamp(17px,1.6vw,20px);line-height:1.5;font-weight:700;color:var(--neutral-0);letter-spacing:-.005em}
 .hub-std b{color:var(--lime);font-weight:800}
 .rs-list{margin-top:26px;display:grid;gap:12px}
-.rs{border:1px solid rgba(186,244,233,.24);border-radius:16px;background:rgba(7,62,56,.32);padding:16px 18px 18px;
+#hub .rs{border:1px solid rgba(186,244,233,.24);border-radius:16px;background:rgba(7,62,56,.32);padding:16px 18px 18px;
   display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;align-items:start}
 .rs-h{display:flex;gap:12px;align-items:flex-start}
 .rs-h b{font-size:14.5px;line-height:1.25;color:var(--neutral-0);font-weight:800}
@@ -1172,7 +1172,7 @@ table.cx tbody tr:last-child > *{border-bottom:0}
 .pl dt{font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--n500);line-height:1.4}
 .pl dd{margin:0;font-size:13px;line-height:1.45;color:var(--n800)}
 @media(max-width:1000px){
-  .rs{grid-template-columns:1fr;gap:12px}
+  #hub .rs{grid-template-columns:1fr;gap:12px}
   nav.idx{grid-template-columns:repeat(2,minmax(0,1fr))}
   .pp{grid-template-columns:52px minmax(0,1fr)}
   .pp-m{grid-column:2;border-left:0;border-top:1px solid var(--n200)}
@@ -1195,7 +1195,7 @@ table.cx tbody tr:last-child > *{border-bottom:0}
 .hub-eyebrow{margin-top:0}
 .hub-std{margin-top:10px;font-size:clamp(16px,1.42vw,19px);line-height:1.45;max-width:64ch}
 .rs-list{margin-top:18px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.rs{display:flex;flex-direction:column;gap:10px;padding:13px 15px 14px;grid-template-columns:none;border-radius:14px}
+#hub .rs{display:flex;flex-direction:column;gap:10px;padding:13px 15px 14px;grid-template-columns:none;border-radius:14px}
 .rs-h{align-items:center;gap:10px}
 .rs-h b{font-size:13.5px}
 .rs-n{width:24px;height:24px;border-radius:7px;font-size:13px}
@@ -1229,7 +1229,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 @media(max-width:620px){.rs-cs3{grid-template-columns:repeat(3,minmax(0,1fr))}.rs-cs{flex-direction:column;align-items:flex-start}.rs-cs .lg{width:auto}}
 @media(max-width:560px){#hub{padding-top:18px}.rs-pl li small{display:none}}
 .rs-list{gap:1px;background:rgba(186,244,233,.16);border:1px solid rgba(186,244,233,.22);border-radius:18px;overflow:hidden}
-.rs{border:0;border-radius:0;background:rgba(6,46,41,.78);padding:15px 18px 16px;gap:10px;justify-content:flex-start}
+#hub .rs{border:0;border-radius:0;background:rgba(6,46,41,.78);padding:15px 18px 16px;gap:10px;justify-content:flex-start}
 .rs-kpi{display:flex;align-items:center;gap:12px}
 .rs-kpi > b{font-size:34px;font-weight:300;line-height:1;letter-spacing:-.03em;color:var(--lime);min-width:44px}
 .rs-kpi > span{display:flex;flex-direction:column;gap:2px;font-size:13px;font-weight:700;line-height:1.2;color:var(--neutral-0)}
@@ -1303,6 +1303,12 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 .rs-kpi em{font-size:11px;letter-spacing:.12em;color:var(--neutral-0)}
 .rs-kpi i{font-style:normal;font-weight:800;color:var(--lime)}
 .rs-kpi .c{display:block}
+.lcg-fases{margin:16px 0 14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.lcg-fases > div{border:1px solid rgba(186,244,233,.28);border-radius:14px;padding:14px 16px;background:rgba(255,255,255,.05)}
+.lcg-fases b{display:block;font-size:14px;color:var(--neutral-0);font-weight:800}
+.lcg-fases span{display:block;margin-top:3px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--lime)}
+.lcg-fases p{margin-top:8px;font-size:13px;line-height:1.5;color:var(--green-100)}
+@media(max-width:820px){.lcg-fases{grid-template-columns:1fr}}
 
 </style>
 </head>
@@ -1400,7 +1406,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 
 <template id="s02">
 <section class="sec dark"><div class="wrap">
-<div class="eyebrow">1.1 · Quién es Banco BASE</div>
+<div class="eyebrow">1.1 · ¿Quién es Banco BASE?</div>
 <h2 class="sh one" tabindex="-1">Franquicia cambiaria, calificación mxA+ <em>y cuenta multidivisa</em></h2>
 <p class="lede">Antes de cualquier hipótesis conviene decir qué está demostrado. Todo lo de esta sección es público y está fechado. Ninguna propuesta posterior supone que falte algo que ya existe.</p>
 <div class="g3 mt32">
@@ -1411,7 +1417,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 <div class="dk-card"><span class="idn num">+24.62&nbsp;%</span><h4 style="margin-top:12px">Inteligencia económica propia</h4><p style="text-align:justify;hyphens:auto">Grupo Financiero BASE publica su Perspectiva Económica con datos del cubo de comercio exterior de Banco de México. En octubre de 2026 la prensa citó su lectura de las exportaciones del primer semestre: 389,723 millones de dólares, 24.62&nbsp;% más que un año antes.</p><p class="src">Fuente 13 · El Cronista, octubre de 2026.</p></div>
 <div class="dk-card"><span class="idn num">8</span><h4 style="margin-top:12px">Banca digital en construcción</h4><p style="text-align:justify;hyphens:auto">La cuenta digital empresarial opera hasta con ocho monedas desde una misma plataforma. En julio de 2026 la banca digital especializada en tesorería estaba en prueba con clientes; a septiembre de 2026 la inversión acumulada en agenda digital, canales y talento sumaba $384 millones.</p><p class="src">Fuentes 11, 13 y 14 · julio a noviembre de 2026.</p></div>
 </div>
-<div class="blk-h one"><span class="k">Franquicia cambiaria</span><h3>Una mesa de divisas, dieciocho plazas <em>y seis corresponsales</em></h3></div>
+<div class="blk-h one"><span class="k">Franquicia cambiaria</span><h3>Operación Actual <em>de Banco BASE</em></h3></div>
 <div class="fich">
 <div class="lt">
 <div class="eyebrow">Operación · San Pedro Garza García, Nuevo León</div>
@@ -1439,30 +1445,15 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 </template>
 <template id="s04">
 <section class="sec"><div class="wrap">
-<div class="eyebrow">1.2 · Trayectoria</div>
-<h2 class="sh one" tabindex="-1">De sistemas nuevos a la meta de triplicar clientes</h2>
+<div class="eyebrow">1.1 · ¿Quién es Banco BASE?</div>
+<h2 class="sh one" tabindex="-1">Trayectoria de la Compañía <em>&amp; Objetivos</em></h2>
 <p class="lede">Treinta y seis meses de decisiones públicas, cada una con su fecha: un programa tecnológico, un plan de inversión a cinco años, una dirección nueva para el rediseño y una meta de clientes al 2028.</p>
 <div class="blk-h one"><span class="k">Clientes activos</span><h3>Los clientes activos pasan de diez mil a veinticuatro mil <em>entre 2025 y 2028</em></h3><p>La cifra de 2025 es la declarada por la institución en el BASE Day de febrero de 2025; la de 2028 es una meta, no un resultado.</p></div>
 <div class="g2 inv">
 <div class="vchart" style="margin-top:0"><div class="inv-h"><b>Clientes activos</b><span>Declarado y meta</span></div><svg aria-label="Clientes activos de Banco BASE: 10,000 declarados en 2025 y meta de 24,000 en 2028." id="invsvg" role="img" viewBox="0 0 560 320"></svg></div>
 <div class="usd"><span class="u-k">Inversión declarada, 2026 a 2030</span><b class="u-n num">2,000<small> millones de pesos</small></b><p class="u-t">Plan a cinco años en tecnología y talento, anunciado en febrero de 2025 y ratificado en febrero de 2026. Para 2026 la institución sitúa el monto entre 500 y 600 millones de pesos; a septiembre de 2026 la inversión acumulada era de $384 millones.</p></div>
 </div>
-<p class="src">Fuentes 6, 7, 11 y 14. La gráfica compara dos cifras de la misma definición (clientes activos); no incluye los datos de otras definiciones que aparecen en la tabla siguiente.</p>
-<div class="blk-h one"><span class="k">Cifras publicadas</span><h3>Cada fuente cuenta empresas atendidas <em>con una definición distinta</em></h3><p>Cada cifra responde a una pregunta distinta: clientes atendidos, empresas atendidas, empresas en cartera y clientes activos. La institución precisa que el universo atendido incluye empresas y personas físicas, y que la cifra relevante para este análisis es la de empresas.</p></div>
-<div class="tscroll">
-<table class="t">
-<colgroup><col style="width:24%"/><col style="width:18%"/><col style="width:40%"/><col style="width:18%"/></colgroup>
-<thead><tr><th>Cifra publicada</th><th>Fecha</th><th>Qué mide, según la fuente</th><th>Origen</th></tr></thead>
-<tbody>
-<tr><td class="num">Más de 20,000 clientes</td><td>Agosto de 2019</td><td>Clientes atendidos, con 16 plazas y 995 colaboradores</td><td>Aviso a la BMV</td></tr>
-<tr><td class="num">Más de 25,000 clientes</td><td>Febrero de 2024</td><td>Clientes atendidos en total, entre empresas y personas físicas, con 18 plazas y Toronto</td><td>Aviso a la BMV</td></tr>
-<tr><td class="num">Más de 15,000 empresas</td><td>Octubre de 2026</td><td>La parte empresarial de ese universo, el segmento que define el negocio</td><td>Precisión de Banco BASE</td></tr>
-<tr><td class="num">10,000 empresas</td><td>Febrero de 2025</td><td>Clientes activos, con la meta de triplicarlos al 2028</td><td>BASE Day</td></tr>
-<tr><td class="num">Más de 11,000 empresas</td><td>Febrero de 2026</td><td>Empresas en cartera, que operan principalmente en comercio exterior</td><td>BASE Day</td></tr>
-</tbody>
-</table>
-<div class="tcap">No es una serie. Como cifras operativas se usan las dos más recientes y de mayor jerarquía: más de 15,000 empresas atendidas y la meta de 24,000 clientes activos al 2028. Fuentes 2, 4, 6, 8 y 25.</div>
-</div>
+<p class="src">Fuentes 6, 7, 11 y 14. La gráfica compara dos cifras de la misma definición (clientes activos); otras fuentes cuentan empresas atendidas con otra definición y no se suman aquí.</p>
 <div class="blk-h one"><span class="k">Línea de tiempo</span><h3>Cinco decisiones <em>que ordenan el plan a 2028</em></h3></div>
 <div class="tl">
 <div class="tl-i"><div class="dt">2023</div><h4>Programa tecnológico multianual</h4><p>El Informe Anual Integrado 2023 describe un programa multianual para modernizar los componentes y sistemas críticos de tecnología, el lanzamiento de BASEinet y la incorporación de la ciencia de datos. El grupo cerró el año con 1,082 colaboradores.</p></div>
@@ -1471,7 +1462,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 <div class="tl-i"><div class="dt">18 de febrero de 2026 · 40 aniversario</div><h4>Lorenzo Barrera Jaime encabeza Producto y Transformación</h4><p>El BASE Day reporta $5,100 millones de negocio principal (+11&nbsp;%), utilidad después de impuestos de $2,657 millones, margen financiero 15&nbsp;% menor, 1,500 colaboradores, más de 90 perfiles tecnológicos por incorporar y $500 millones destinados a 2026.</p></div>
 <div class="tl-i"><div class="dt">Julio a octubre de 2026</div><h4>Sexto corresponsal, banca digital en prueba y foco en la capital</h4><p>En julio, la institución suma su sexto banco corresponsal y prueba con clientes la banca digital de tesorería. El 26 de septiembre S&amp;P sube su calificación a mxA+. El 8 de octubre la dirección general describe la inversión como un conjunto de iniciativas, entre ellas IA agéntica, y confirma el foco en la Ciudad de México.</p></div>
 </div>
-<div class="blk-h one"><span class="k">Gobierno y decisión</span><h3>Tres direcciones con nombre <em>y tres áreas por confirmar</em></h3><p>Mapa de interlocución ordenado por niveles y áreas, para ubicar en qué mesa se resuelve cada frente de este análisis y dónde se valida cada hipótesis. Se corrige en la primera sesión.</p></div>
+<div class="blk-h one"><span class="k">Gobierno y decisión</span><h3>Estructura Organizacional <em>&amp; Modelo de Gobierno</em></h3><p>Mapa de interlocución ordenado por niveles y áreas, para ubicar en qué mesa se resuelve cada frente de este análisis y dónde se valida cada hipótesis. Se corrige en la primera sesión.</p></div>
 <div class="og">
 <div class="og-lv"><span class="og-tag">Dirección general</span>
 <div class="og-n key"><div class="og-av">JE</div><b>Julio Escandón</b><span>Dirección general de Banco BASE</span><em>Dirección</em></div>
@@ -1499,8 +1490,8 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 </template>
 <template id="s05">
 <section class="sec"><div class="wrap">
-<div class="eyebrow">1.3 · Portafolio y geografía</div>
-<h2 class="sh one" tabindex="-1">Dieciocho plazas, una oficina en Toronto <em>y una base por triplicar</em></h2>
+<div class="eyebrow">1.1 · ¿Quién es Banco BASE?</div>
+<h2 class="sh one" tabindex="-1">Cobertura Actual <em>de Operación</em></h2>
 <p class="lede">La red atiende a empresas de comercio exterior desde Monterrey hasta la frontera noroeste y el Bajío, con la Ciudad de México declarada como prioridad de expansión. El mapa traza la matriz, las plazas y la cobertura regional identificadas en fuentes públicas.</p>
 <div class="mapwrap mt32">
 <div class="mapbar">
@@ -1527,23 +1518,16 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 <p class="src">Fuentes 1, 3, 4, 12 y 28: perfil de la emisora en la Bolsa Mexicana de Valores, informe anual y avisos a la Bolsa, Bloomberg Línea (8 de octubre de 2026) y perfiles públicos de LinkedIn, consultados el 23 de octubre de 2026. Banco BASE declara 18 plazas en México y una oficina de representación en Toronto; el maestro completo de oficinas, con plantilla y cartera por plaza, se integra en el prediagnóstico. La ubicación de cada punto es aproximada, a nivel colonia o ciudad; no es una georreferencia del domicilio.</p>
 </div>
 
-<div class="blk-h one"><span class="k">La aritmética del reto</span><h3>Tres cifras públicas <em>que fijan el tamaño del reto</em></h3></div>
-<div class="arit">
-<div class="a1"><b class="num">10,000 &rarr; 24,000</b><span>Clientes activos: lo declarado en febrero de 2025 y la meta al 2028. La relación entre la base atendida y la activa se define en el perfilamiento.</span><em>Fuentes 6 y 8</em></div>
-<div class="a2"><b class="num">1,500</b><span>Colaboradores en el grupo en febrero de 2026, frente a 995 en agosto de 2019.</span><em>Fuentes 2 y 8</em></div>
-<div class="a3"><b class="num">$13,000<sup>M</sup></b><span>Colocación prevista en crédito empresarial al cierre de 2026, según la dirección.</span><em>Fuente 10</em></div>
-</div>
-<p class="note">La meta de clientes y la de participación de mercado, que busca duplicarse hasta 10&nbsp;% al 2028, se declararon juntas. Entre ambas hay una decisión intermedia que no es pública: cuántos de esos clientes nuevos llegan por plaza física, cuántos por plataforma y qué contribución mínima justifica cada ruta. Es la primera parada del prediagnóstico.</p>
-<div class="blk-h one"><span class="k">Simulador · contribución por cliente</span><h3>Un cliente empresarial, <em>cuatro economías y un costo de servir</em></h3><p>Mueve el volumen de divisas, el diferencial, la cobertura de derivados, el saldo de crédito y el costo de servir para ver cuánto aporta cada economía a la contribución anual de un cliente y a partir de qué diferencial cubre su costo.</p></div>
+<div class="blk-h one"><span class="k">Simulador</span><h3>Contribución por cliente</h3><p>Mueve el volumen de divisas, el diferencial, la cobertura de derivados, el saldo de crédito y el costo de servir para ver cuánto aporta cada economía a la contribución anual de un cliente y a partir de qué diferencial cubre su costo.</p></div>
 <div class="sim" id="simA"></div>
 
-<div class="blk-h one"><span class="k">Simulador · jornada y rotación</span><h3>La jornada de 2027, <em>línea por línea</em></h3><p>Mueve el número de plazas, las horas de cobertura, las personas de cara al cliente y la rotación para ver el efecto de la jornada legal escalonada sobre la cobertura de asesoría de la red y sobre el costo de reponer personal.</p></div>
+<div class="blk-h one"><span class="k">Simulador</span><h3>Costo de cobertura <em>de la jornada</em></h3><p>Mueve el número de plazas, las horas de cobertura, las personas de cara al cliente y la rotación para ver el efecto de la jornada legal escalonada sobre la cobertura de asesoría de la red y sobre el costo de reponer personal.</p></div>
 <div class="sim" id="simJ"></div>
 </div></section>
 </template>
 <template id="s06">
 <section class="sec dark"><div class="wrap">
-<div class="eyebrow">1.4 · Frente a su competencia</div>
+<div class="eyebrow">1.2 · Entorno en la industria</div>
 <h2 class="sh one" tabindex="-1">Banco BASE frente a Monex, <em>Finamex y Kapital Bank</em></h2>
 <p class="lede">Las variables se definieron antes que las empresas, a partir del reto: foco del modelo, escala cambiaria publicada, red física, plataforma de tesorería y alcance internacional. Los comparables se eligieron por modelo de negocio, no por tamaño de balance.</p>
 <div class="tscroll mt32">
@@ -1589,16 +1573,16 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 </table>
 <div class="tcap">Fuentes 6, 11, 13, 14, 22, 24 y 26. Las celdas marcadas como no publicadas no se estiman. Los bancos universales (BBVA, Banorte, Santander, Citi y HSBC) forman una cohorte sin ficha propia: operan mesas de cambio dentro de una oferta bancaria completa y no publican volumen cambiario empresarial por separado, así que ninguna variable de la tabla sería comparable. Compiten por el mismo cliente con otra lógica: para ellos la divisa es un producto más de la relación. London Consulting Group México tiene publicado además un caso de éxito con una institución de banca empresarial que compite con Banco BASE en su mercado natural; por esa razón no aparece en la sección 13.</div>
 </div>
-<div class="blk-h one"><span class="k">Lectura</span><h3>La integración es la ventaja <em>y también el punto ciego</em></h3></div>
+<div class="blk-h one"><span class="k">Uno de los desafíos de la industria</span><h3>Modelo de Rentabilidad Diferenciada <em>en tiempo real</em></h3></div>
 <div class="g2">
 <div class="dk-card"><h4>Una relación que reúne seis productos</h4><p style="text-align:justify;hyphens:auto">Frente a los especialistas, Banco BASE reúne en una sola relación divisas, coberturas, pagos, crédito empresarial, arrendamiento puro y análisis económico propio. Esa integración es su argumento frente al banco universal, que trata la divisa como un producto más, y frente a la casa de bolsa, que no ofrece crédito ni pagos con el mismo alcance. Su participación de 8.17&nbsp;% en divisas del sector privado y la meta de 10&nbsp;% al 2028 son consistentes con ese posicionamiento.</p><p class="src">Fuentes 6, 11, 13 y 14 · cifras a septiembre de 2026 y febrero de 2026.</p></div>
-<div class="dk-card"><h4>La contribución del cliente completo se arma con datos internos</h4><p style="text-align:justify;hyphens:auto">Cuando una misma empresa compra divisas, contrata una cobertura, toma un crédito y arrienda equipo, el margen se reparte entre productos y mesas distintas. Con una oferta tan amplia, la contribución de cada cliente depende de que esas economías se consoliden en una sola cifra. Un comparable de un solo producto la tiene por construcción; para BASE es un ejercicio que se hace con datos internos y es la primera parada del prediagnóstico.</p><p class="src">Se dimensiona con el core bancario y los reportes por producto.</p></div>
+<div class="dk-card"><h4>La rentabilidad por cliente <em>sale de datos internos</em></h4><p style="text-align:justify;hyphens:auto">Cuando una misma empresa compra divisas, contrata una cobertura, toma un crédito y arrienda equipo, el margen se reparte entre productos y mesas distintas. Con una oferta tan amplia, la contribución de cada cliente depende de que esas economías se consoliden en una sola cifra. Un comparable de un solo producto la tiene por construcción; para BASE, tenerla al día y por cliente es lo que permite diferenciar precio, plazo y atención, y es la primera parada del prediagnóstico.</p><p class="src">Se dimensiona con el core bancario y los reportes por producto.</p></div>
 </div>
 </div></section>
 </template>
 <template id="s03">
 <section class="sec"><div class="wrap">
-<div class="eyebrow">1.5 · Entorno 2026</div>
+<div class="eyebrow">1.2 · Entorno en la industria</div>
 <h2 class="sh one" tabindex="-1">Menos competidores, T-MEC en revisión <em>y tasas a la baja</em></h2>
 <p class="lede">Los cambios de esta sección tienen fecha de entrada en vigor publicada. Unos amplían la demanda del cliente de comercio exterior y otros presionan el margen y la plantilla de Banco BASE.</p>
 <div class="steps mt32">
@@ -1630,9 +1614,9 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 </template>
 <template id="op">
 <section class="sec tint"><div class="wrap">
-<div class="eyebrow">1.6 · Oportunidades</div>
+<div class="eyebrow">1.3 · Oportunidades</div>
 <h2 class="sh one" tabindex="-1">Menos competidores y más exportaciones <em>empujan la meta de 10 %</em></h2>
-<p class="lede">De lo que se vio en los apartados anteriores, cuatro hechos juegan a favor de Banco BASE en 2026: competidores fuera del mercado cambiario, exportaciones que crecen a doble dígito, una meta de participación declarada y una oferta que los bancos de nicho no integran. Las cuatro se capturan cliente por cliente.</p>
+<p class="lede">De lo que se vio en 1.1 y 1.2, cuatro hechos juegan a favor de Banco BASE en 2026: competidores fuera del mercado cambiario, exportaciones que crecen a doble dígito, una meta de participación declarada y una oferta que los bancos de nicho no integran. Las cuatro se capturan cliente por cliente.</p>
 
 <div class="op-list mt32">
 
@@ -1646,7 +1630,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 </div>
 <div class="op-d">
 <b class="num">3</b><span>instituciones señaladas por FinCEN</span><i>Tesoro de EE. UU. · 25 jun 2025</i>
-<dl><dt>Se ve en</dt><dd>1.5 · Entorno 2026</dd><dt>Se aprovecha con</dt><dd>V3 · Expediente de alta (3.1)</dd></dl>
+<dl><dt>Se ve en</dt><dd>1.2 · Entorno en la industria</dd><dt>Se aprovecha con</dt><dd>V3 · Expediente de alta (3.1)</dd></dl>
 </div>
 </article>
 <article class="op" data-corto="Exportaciones 24.62 % arriba en el semestre">
@@ -1659,7 +1643,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 </div>
 <div class="op-d">
 <b class="num">24.62<sup>%</sup></b><span>crecimiento de las exportaciones, primer semestre de 2026</span><i>El Cronista · oct 2026</i>
-<dl><dt>Se ve en</dt><dd>1.1 · Quién es Banco BASE</dd><dt>Se aprovecha con</dt><dd>V2 · Bandas de precio (3.1)</dd></dl>
+<dl><dt>Se ve en</dt><dd>1.1 · ¿Quién es Banco BASE?</dd><dt>Se aprovecha con</dt><dd>V2 · Bandas de precio (3.1)</dd></dl>
 </div>
 </article>
 <article class="op" data-corto="De 8.17 % a 10 % del mercado de divisas">
@@ -1672,7 +1656,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 </div>
 <div class="op-d">
 <b class="num">8.17<sup>%</sup></b><span>participación en divisas del sector privado, 12 meses a sep 2026</span><i>Red Financiera · 2 nov 2026</i>
-<dl><dt>Se ve en</dt><dd>1.4 · Frente a su competencia</dd><dt>Se aprovecha con</dt><dd>V1 · Contribución por cliente (3.1)</dd></dl>
+<dl><dt>Se ve en</dt><dd>1.2 · Entorno en la industria</dd><dt>Se aprovecha con</dt><dd>V1 · Contribución por cliente (3.1)</dd></dl>
 </div>
 </article>
 <article class="op" data-corto="Divisas, pagos y crédito en una sola relación">
@@ -1685,55 +1669,12 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 </div>
 <div class="op-d">
 <b class="num">+15,000</b><span>empresas atendidas, de más de 25,000 clientes</span><i>Banco BASE · oct 2026</i>
-<dl><dt>Se ve en</dt><dd>1.4 · Frente a su competencia</dd><dt>Se aprovecha con</dt><dd>V1 · Contribución por cliente (3.1)</dd></dl>
+<dl><dt>Se ve en</dt><dd>1.2 · Entorno en la industria</dd><dt>Se aprovecha con</dt><dd>V1 · Contribución por cliente (3.1)</dd></dl>
 </div>
 </article>
 
 </div>
-<p class="note">Que Banco BASE capture estas oportunidades depende de cuánto deja cada cliente nuevo y de qué tan rápido se da de alta; el siguiente apartado lo plantea como hipótesis.</p>
-</div></section>
-</template>
-<template id="s01">
-<section class="sec tint"><div class="wrap">
-<div class="eyebrow">1.7 · Nuestra lectura</div>
-<h2 class="sh one" tabindex="-1">La meta de 24,000 clientes <em>se paga con margen por cliente</em></h2>
-<p class="lede">Entre 2023 y 2026, Banco BASE resolvió el acceso al cliente empresarial de comercio exterior y financió el rediseño de su tecnología. La meta de 24,000 clientes activos al 2028 se mide ahora contra un margen financiero que cedió 15&nbsp;% en 2025.</p>
-<div class="mesh full mt32">
-<div class="eyebrow" style="color:var(--lime)">Hipótesis central</div>
-<h3 class="jt" style="margin-top:14px">Cada cliente reúne cuatro economías de margen distinto, y triplicar la base solo multiplica la utilidad si el margen se mide por cliente.</h3>
-<p class="jt">Banco BASE atiende a empresas de comercio exterior con divisas y derivados, instrumentos financieros, crédito empresarial y arrendamiento puro; en 2026 suma una banca digital de tesorería. En 2025 el negocio principal creció 11&nbsp;% y el margen financiero cayó 15&nbsp;% por el entorno de tasas. Triplicar la base activa multiplica operaciones, expedientes y horas de asesor antes de multiplicar margen. La restricción de los próximos 24 meses migró de captar a servir con contribución conocida: cuánto deja cada cliente al sumar sus economías, cuánto cuesta darlo de alta y sostenerlo en cumplimiento, y cuánta capacidad de asesor consume. El monto en pesos se dimensiona en un prediagnóstico con la información de Banco BASE.</p>
-</div>
-<div class="blk-h one"><span class="k">Migración de la restricción</span><h3>De la licencia al margen por cliente <em>en tres etapas</em></h3></div>
-<div class="mig">
-<div class="mg"><span class="yy">2011 · 2019 · Licencia y escala</span><h4>La restricción era la licencia y la escala</h4><p>Banco BASE se constituyó como banca múltiple el 6 de septiembre de 2011 sobre una franquicia cambiaria fundada en 1986. En agosto de 2019 operaba con 16 plazas, 995 colaboradores y más de 20,000 clientes.</p><span class="tagl">Hecho · Fuentes 1, 2 y 9</span></div>
-<div class="mar">→</div>
-<div class="mg"><span class="yy">2020 · 2025 · Captación y rediseño</span><h4>La restricción pasó al acceso al cliente</h4><p>La red llegó a 17 plazas en abril de 2020 y a 18 en febrero de 2024, con una oficina en Toronto. El informe anual de 2023 describe un programa multianual de modernización de sistemas críticos y en febrero de 2025 se anunció un plan de 2,000 millones de pesos a cinco años.</p><span class="tagl">Hecho · Fuentes 3, 4, 5 y 6</span></div>
-<div class="mar">→</div>
-<div class="mg dk"><span class="yy">2026 · 2028 · Contribución por cliente</span><h4>La restricción está en el margen por cliente</h4><p>Con 24,000 clientes activos como meta y un margen financiero 15&nbsp;% menor en 2025, el precio de cada operación, el costo del expediente y la capacidad de asesor pesan más que el volumen. Si la contribución no se consolida por cliente, la decisión de a quién defender con precio se toma con información parcial.</p><span class="tagl">Hipótesis · se dimensiona en el prediagnóstico</span></div>
-</div>
-<p class="note">Diagrama cualitativo. Las cifras de cada etapa provienen de las fuentes citadas del apartado 4.2. La ubicación de la restricción en la tercera etapa es una hipótesis de London Consulting Group México que el prediagnóstico dimensiona con la información de la institución.</p>
-<div class="g2 eq mt32">
-<div class="card" style="border-left:3px solid var(--green-500)">
-<div class="eyebrow">En voz de Banco BASE</div>
-<div class="quote-row" style="margin-top:16px">
-<span class="q-ini">JE</span>
-<div>
-<p class="qt" style="text-align:justify;hyphens:auto">Los clientes y prospectos de la Ciudad de México «valorarán nuestro modelo de servicio».</p>
-<p class="qs">Julio Escandón, dirección general de Banco BASE, sobre la apuesta por la capital. Bloomberg Línea, 8 de octubre de 2026.</p>
-</div>
-</div>
-<p class="src">Fuente 12 · contenido patrocinado que reproduce declaraciones y cifras de la propia institución. La dirección describió la inversión de 2,000 millones de pesos como un conjunto de iniciativas, entre ellas la IA agéntica, para diferenciar la forma de servir al cliente.</p>
-</div>
-<div class="card" style="border-left:3px solid var(--lime)">
-<div class="eyebrow">La tesis en tres cifras</div>
-<div class="hb" style="margin-top:18px">
-<div class="hb-row"><div class="nm">Colocación prevista<small>Crédito empresarial, cierre de 2026</small></div><div class="tr"><div class="fl" style="width:100%;background:#C98A1F"></div></div><div class="vv">$13,000 M</div></div>
-<div class="hb-row"><div class="nm">Negocio principal<small>Ejercicio 2025, 11&nbsp;% sobre el año previo</small></div><div class="tr"><div class="fl" style="width:39%;background:var(--green-800)"></div></div><div class="vv">$5,100 M</div></div>
-<div class="hb-row"><div class="nm">Inversión de 2026 a 2030<small>Tecnología y talento, cinco años</small></div><div class="tr"><div class="fl" style="width:15%;background:var(--green-500)"></div></div><div class="vv">$2,000 M</div></div>
-</div>
-<p class="src">Fuentes 7, 8 y 10 · BASE Day del 18 y 19 de febrero de 2026 y Grupo En Concreto del 16 de julio de 2026. El ancho de cada barra es proporcional a su monto en pesos; la colocación es una previsión declarada por la institución.</p>
-</div>
-</div>
+<p class="note">Que Banco BASE capture estas oportunidades depende de cuánto deja cada cliente nuevo y de qué tan rápido se da de alta; la sección 2 lo plantea reto por reto.</p>
 </div></section>
 </template>
 <template id="pp">
@@ -1752,7 +1693,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 <p>El negocio principal creció 11 % en 2025, pero la baja de tasas restó 15 % al margen financiero. Con instrumentos financieros como 55 % de los ingresos y la cartera en 7 %, la meta de 24,000 clientes activos al 2028 se paga con lo que deja cada cliente en las cuatro economías, no con el volumen operado.</p>
 <div class="pp-ev"><span class="pp-tag hecho">Hecho</span><span>Mezcla de ingresos: instrumentos 55 %, divisas 27 %, intereses de cartera 7 %</span><i>Moody's Local · nov 2025</i></div>
 </div>
-<div class="pp-m"><b>Indicador que lo mide</b><span>Contribución por cliente con costo de servir asignado</span><b>Detalle en</b><span>2.2 · ficha 01 y 2.3 · pregunta 01</span></div>
+<div class="pp-m"><b>Indicador que lo mide</b><span>Contribución por cliente con costo de servir asignado</span><b>Detalle en</b><span>2.2 · ficha 01</span></div>
 </article>
 <article class="pp" data-corto="Diferencial cambiario sin banda común">
 <div class="pp-id num">P2</div>
@@ -1762,7 +1703,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 <p>Para pasar de 8.17 % a 10 % del mercado de divisas, el crecimiento llega por clientes nuevos que comparan precio contra Monex, Finamex y Kapital Bank. Sin una banda por segmento, cada concesión del asesor sale del margen y no queda registro de la operación cotizada y no cerrada.</p>
 <div class="pp-ev"><span class="pp-tag hipotesis">Hipótesis</span><span>Meta de 10 % de participación en divisas al 2028 con 8.17 % a septiembre de 2026</span><i>Red Financiera · 2 nov 2026</i></div>
 </div>
-<div class="pp-m"><b>Indicador que lo mide</b><span>Dispersión del diferencial otorgado por asesor, plaza y cruce</span><b>Detalle en</b><span>2.2 · ficha 02 y 2.3 · preguntas 02 y 03</span></div>
+<div class="pp-m"><b>Indicador que lo mide</b><span>Dispersión del diferencial otorgado por asesor, plaza y cruce</span><b>Detalle en</b><span>2.2 · ficha 02</span></div>
 </article>
 <article class="pp" data-corto="Expediente que frena la meta de clientes">
 <div class="pp-id num">P3</div>
@@ -1772,7 +1713,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 <p>Tras las órdenes de FinCEN de octubre de 2025, clientes de tres instituciones buscaron otro banco cambiario. Cada alta exige un expediente de prevención de lavado más estricto, y la propia dirección destinó parte de los $500 millones de 2026 a cumplimiento, automatización y alta de clientes.</p>
 <div class="pp-ev"><span class="pp-tag senal">Señal</span><span>$500 millones en 2026 para cumplimiento, automatización, alta de clientes y capacidad de asesores</span><i>Excélsior · 2026</i></div>
 </div>
-<div class="pp-m"><b>Indicador que lo mide</b><span>Tiempo total y horas de personal por alta y por revisión</span><b>Detalle en</b><span>2.2 · ficha 03 y 2.3 · pregunta 04</span></div>
+<div class="pp-m"><b>Indicador que lo mide</b><span>Tiempo total y horas de personal por alta y por revisión</span><b>Detalle en</b><span>2.2 · ficha 03</span></div>
 </article>
 <article class="pp" data-corto="Capacidad de asesoría frente a 46 horas">
 <div class="pp-id num">P4</div>
@@ -1782,7 +1723,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 <p>Con cerca de 1,500 colaboradores en 18 plazas, la jornada baja a 46 horas en 2027 y a 40 en 2030, con registro electrónico por persona. Cada hora de asesor se encarece justo cuando la meta pide atender más clientes con la misma plantilla.</p>
 <div class="pp-ev"><span class="pp-tag hecho">Hecho</span><span>Reducción escalonada de la jornada y registro electrónico desde el 1 de enero de 2027</span><i>DOF · 1 may 2026</i></div>
 </div>
-<div class="pp-m"><b>Indicador que lo mide</b><span>Clientes atendidos y horas de asesoría por asesor y por plaza</span><b>Detalle en</b><span>2.2 · ficha 04 y 2.3 · pregunta 06</span></div>
+<div class="pp-m"><b>Indicador que lo mide</b><span>Clientes atendidos y horas de asesoría por asesor y por plaza</span><b>Detalle en</b><span>2.2 · ficha 04</span></div>
 </article>
 <article class="pp" data-corto="Banca digital de tesorería aún en prueba">
 <div class="pp-id num">P5</div>
@@ -1802,7 +1743,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 <p>La cartera es 6.3 % de los activos y la meta es cerrar 2026 con cerca de $13,000 millones colocados en empresas de comercio exterior. Las revisiones anuales del T-MEC y los aranceles de 5 a 50 % a países sin tratado cambian el riesgo por industria y por cliente.</p>
 <div class="pp-ev"><span class="pp-tag senal">Señal</span><span>Cartera de 6.3 % de los activos e IMOR de 3.2 %, con concentración por región, industria y cliente</span><i>Moody's Local · nov 2025</i></div>
 </div>
-<div class="pp-m"><b>Indicador que lo mide</b><span>Concentración y contribución de la cartera por industria exportadora</span><b>Detalle en</b><span>2.2 · ficha 06 y 2.3 · pregunta 05</span></div>
+<div class="pp-m"><b>Indicador que lo mide</b><span>Concentración y contribución de la cartera por industria exportadora</span><b>Detalle en</b><span>2.2 · ficha 06</span></div>
 </article>
 
 </div>
@@ -1831,43 +1772,14 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 </div>
 <div class="mesh full mt32">
 <h3 class="jt">Dónde entra London Consulting Group México</h3>
-<p class="jt">No solamente identificamos qué debería cambiar; ayudamos a implementar los cambios y hacer que las cosas sucedan. Nuestro trabajo se concentra en tres frentes concretos, acotados a 12 o 18 meses: medición de contribución por cliente y producto, disciplina de precio y costo de servir, y productividad de la operación de cara al cliente, desde el alta hasta la renovación. Cada frente se dimensiona antes de proponerse, y el retorno se garantiza por contrato.</p>
+<p class="jt">No solamente identificamos qué debería cambiar; ayudamos a implementar los cambios y hacer que las cosas sucedan, con la Metodología de London Consulting Group México en tres fases:</p>
+<div class="lcg-fases">
+<div><b>Fase 1 · Descubrimiento</b><span>2 a 3 semanas</span><p>Prediagnóstico con entrevistas, Nivel de Madurez Organizacional, resumen de oportunidades y propuesta de proyecto.</p></div>
+<div><b>Fase 2 · Transformación</b><span>2 meses de Deep Dive y 7 de proyecto</span><p>Analítica de datos y Gemba Walks, alineación estratégica y macroestructura, modelo de indicadores, y diseño, capacitación e implementación con el usuario al centro.</p></div>
+<div><b>Fase 3 · Continuidad</b><span>1 año de monitoreo del ROI</span><p>Cuarto de control, visitas post proyecto y beneficio medido contra la línea base acordada.</p></div>
 </div>
-</div></section>
-</template>
-<template id="s09">
-<section class="sec"><div class="wrap">
-<div class="eyebrow">2.3 · Lo que confirman sus datos</div>
-<h2 class="sh one" tabindex="-1">Contribución, precio y expediente <em>fijan el arranque</em></h2>
-<p class="lede">Cada pregunta tiene dos respuestas posibles y cada respuesta define un alcance distinto de trabajo. Son la bifurcación que determina por dónde empieza el prediagnóstico y cuánto tarda, y se responden con el equipo de Banco BASE y con las bases que ya existen.</p>
-<div class="g3 mt32">
-<div class="qc"><span class="tg">01 · Contribución</span>
-<h4>¿Existe un estado de resultados por cliente que sume sus economías?</h4>
-<div class="rows"><div class="r"><b>A</b><span>Existe consolidado por cliente: el trabajo arranca en priorización por margen y disciplina de precio.</span></div>
-<div class="r"><b>B</b><span>La rentabilidad vive por producto o por entidad: el primer bloque construye el modelo de contribución.</span></div></div></div>
-<div class="qc"><span class="tg">02 · Precio</span>
-<h4>¿Se mide la dispersión del diferencial cambiario otorgado, por asesor y por plaza?</h4>
-<div class="rows"><div class="r"><b>A</b><span>Hay tablero de precio con autorizaciones: el trabajo es cerrar bandas y excepciones.</span></div>
-<div class="r"><b>B</b><span>El diferencial se autoriza caso por caso: primero se reconstruye la serie por operación.</span></div></div></div>
-<div class="qc"><span class="tg">03 · Demanda</span>
-<h4>¿Se registra la operación cotizada y no cerrada?</h4>
-<div class="rows"><div class="r"><b>A</b><span>Se captura la cotización perdida con su motivo: se cuantifica la venta perdida por precio y por tiempo de respuesta.</span></div>
-<div class="r"><b>B</b><span>Solo queda lo cerrado: el registro se instrumenta desde la primera semana.</span></div></div></div>
-<div class="qc"><span class="tg">04 · Cumplimiento</span>
-<h4>¿Cuánto cuesta un expediente, en tiempo y en horas de personal?</h4>
-<div class="rows"><div class="r"><b>A</b><span>Hay medición del tiempo por alta y por revisión periódica: se optimiza el proceso.</span></div>
-<div class="r"><b>B</b><span>El dato no se consolida: se mide antes de rediseñar, porque es la restricción para triplicar la base.</span></div></div></div>
-<div class="qc"><span class="tg">05 · Concentración</span>
-<h4>¿Se mide la concentración por cliente, industria y región contra su contribución?</h4>
-<div class="rows"><div class="r"><b>A</b><span>Existe el corte: se trabaja la diversificación con criterio de margen y de riesgo.</span></div>
-<div class="r"><b>B</b><span>Se mide para riesgo y no para rentabilidad: se cruzan ambas lecturas.</span></div></div></div>
-<div class="qc"><span class="tg">06 · Capacidad</span>
-<h4>¿La capacidad de atención se planea contra la demanda o contra la plantilla histórica?</h4>
-<div class="rows"><div class="r"><b>A</b><span>Hay perfil de operaciones por hora y por plaza: se dimensiona la cobertura para la jornada de 2027.</span></div>
-<div class="r"><b>B</b><span>La plantilla se define por plaza y por historia: se construye el modelo de demanda.</span></div></div></div>
+<p class="jt">Para Banco BASE, el Descubrimiento arranca por la contribución por cliente, la disciplina de precio en divisas y el costo del expediente de alta. El retorno se garantiza por contrato.</p>
 </div>
-<p class="src">Se responden en los primeros días del Estudio de Factibilidad, con el equipo de la compañía y con acceso a las bases que ya existen. Si la respuesta es el escenario B, eso define el alcance; no lo impide.</p>
-<div class="lcg"><div class="lh"><b>Dónde suma London Consulting Group México</b><span>Alcance cerrado en la primera semana</span></div><div class="lb">Estas preguntas son el guion de la primera semana. Con las respuestas dejamos el alcance cerrado y el orden de los seis frentes definido por margen: en el escenario B, el dato que falta suele ser el que nadie estaba mirando y el que más valor libera cuando se construye.</div></div>
 </div></section>
 </template>
 <template id="cx">
@@ -1964,7 +1876,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 <div class="eyebrow">3.2 · Agentes de IA aplicados a la operación</div>
 <h2 class="sh one" tabindex="-1">La contribución por cliente <em>ancla siete agentes</em></h2>
 <p class="lede">Banco BASE tiene un programa tecnológico multianual, BASEinet y una banca digital de tesorería en prueba con clientes, y nombró la inteligencia artificial agéntica entre las iniciativas de su plan de inversión (8 de octubre de 2026). Lo que cada sistema contiene y cómo se cruzan sus datos se confirma en el levantamiento. Las decisiones de crédito, la estructuración de una cobertura y la relación con el tesorero siguen en manos de las personas.</p>
-<div class="blk-h one"><span class="k">Qué ya tienen y por dónde entramos</span><h3>Programa tecnológico, BASEinet y banca digital <em>más cuatro cruces de datos</em></h3><p>Los agentes se montan sobre los sistemas que ya operan, sin reemplazarlos. Cada uno necesita un cruce de datos concreto, y el apartado 2.3 lo formula como pregunta.</p></div>
+<div class="blk-h one"><span class="k">Qué ya tienen y por dónde entramos</span><h3>Programa tecnológico, BASEinet y banca digital <em>más cuatro cruces de datos</em></h3><p>Los agentes se montan sobre los sistemas que ya operan, sin reemplazarlos. Cada uno necesita un cruce de datos concreto, que se confirma en el prediagnóstico.</p></div>
 <div class="g2 mt24">
 <div class="dk-card"><h4>Ya existe en Banco BASE</h4>
 <ul class="cond">
@@ -2005,7 +1917,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 </div>
 <div class="ag-foot" id="agF"></div>
 </div>
-<p class="note">Ningún agente lleva promesa de retorno. El impacto de cada uno se calcula en el prediagnóstico, con la información de Banco BASE y contra una línea base acordada. La condición previa de datos de cada agente remite a la pregunta correspondiente del apartado 2.3, y el flujo de la consola es ilustrativo: el catálogo real de sistemas se levanta en la primera semana.</p>
+<p class="note">Ningún agente lleva promesa de retorno. El impacto de cada uno se calcula en el prediagnóstico, con la información de Banco BASE y contra una línea base acordada. Cada agente indica el dato que necesita para operar, y el flujo de la consola es ilustrativo: el catálogo real de sistemas se levanta en la primera semana.</p>
 </div></section>
 </template>
 <template id="s11">
@@ -2208,7 +2120,7 @@ li.rs-mas{display:block;font-size:11px;font-weight:600;color:var(--green-300);pa
 <div class="dk-card"><span class="idn num">01</span><h4 style="margin-top:10px">Finanzas · Contribución por cliente</h4><p>Con el estado de resultados y el catálogo de clientes se arma el consolidado por cliente que ninguna fuente pública contiene. Habilita priorizar por margen y no por volumen.</p></div>
 <div class="dk-card"><span class="idn num">02</span><h4 style="margin-top:10px">Mesa · Diferencial</h4><p>La bitácora de operaciones cambiarias con referencia y autorización mide la dispersión por asesor, plaza y cruce. Habilita bandas de precio con evidencia.</p></div>
 <div class="dk-card"><span class="idn num">03</span><h4 style="margin-top:10px">Cumplimiento · Expediente</h4><p>El flujo de alta con volúmenes y motivos de detención da el costo unitario del expediente. Habilita saber cuánto cuesta cada cliente nuevo antes de triplicar la base.</p></div>
-<div class="dk-card"><span class="idn num">04</span><h4 style="margin-top:10px">Red · Plantilla y cartera</h4><p>El maestro de oficinas con personal y cartera completa el mapa del apartado 1.3. Habilita decidir dónde reforzar y dónde migrar a plataforma.</p></div>
+<div class="dk-card"><span class="idn num">04</span><h4 style="margin-top:10px">Red · Plantilla y cartera</h4><p>El maestro de oficinas con personal y cartera completa el mapa del apartado 1.1. Habilita decidir dónde reforzar y dónde migrar a plataforma.</p></div>
 <div class="dk-card"><span class="idn num">05</span><h4 style="margin-top:10px">Canal · Operaciones por canal</h4><p>La trazabilidad por canal y segmento mide la adopción real de la banca digital y las horas de asesor liberadas. Habilita calcular el retorno de la plataforma.</p></div>
 <div class="dk-card"><span class="idn num">06</span><h4 style="margin-top:10px">Crédito · Exposición</h4><p>La cartera por acreditado con sector y destino de exportación permite leer el riesgo frente a aranceles y a la revisión anual del tratado. Habilita colocar con criterio de exposición.</p></div>
 </div>
@@ -2289,8 +2201,8 @@ window.DATOS={
   duracion:55,
   /* 2.2 · una frase por sección: qué va a leer el prospecto y en qué orden (se imprime en la cabecera de la sección y en el pie de la anterior) */
   hilo:{
-    p1:"Primero, quién es Banco BASE, cómo llegó a 40 años y dónde opera; después, cómo se compara con Monex, Finamex y Kapital Bank y qué cambió en 2026; al final, las cuatro oportunidades que eso abre y nuestra lectura.",
-    p2:"Los seis retos en una vista, cada uno en detalle con el indicador que lo mide y, al final, las preguntas de datos que lo confirman en el prediagnóstico.",
+    p1:"Primero, quién es Banco BASE: su operación, su trayectoria y su cobertura; después, su entorno en la industria frente a Monex, Finamex y Kapital Bank y lo que cambió en 2026; al final, las cuatro oportunidades que eso abre.",
+    p2:"Los seis retos en una vista y, después, cada uno en detalle con el indicador que lo mide y dónde entra London Consulting Group México.",
     p3:"Cada reto cruzado con los cuatro pilares de la Metodología, los agentes de IA que lo atienden, cómo se dimensiona cada palanca y el estudio que pone cifras.",
     p4:"Resultados medidos en aseguradoras del sector financiero con retos parecidos y el método con el que armamos este análisis, con sus 30 fuentes."
   },
@@ -2298,15 +2210,13 @@ window.DATOS={
 
   indice:{
     op:"Menos competidores y más exportaciones empujan la meta de 10 %",
-    s01:"La meta de 24,000 clientes se paga con margen por cliente",
     s02:"Franquicia cambiaria, calificación mxA+ y cuenta multidivisa",
     s03:"Menos competidores, T-MEC en revisión y tasas a la baja",
-    s04:"De sistemas nuevos a la meta de triplicar clientes",
-    s05:"Dieciocho plazas, una oficina en Toronto y una base por triplicar",
+    s04:"Trayectoria de la Compañía & Objetivos",
+    s05:"Cobertura Actual de Operación",
     s06:"Banco BASE frente a Monex, Finamex y Kapital Bank",
     s07:"La meta de clientes se vuelve operación frente por frente",
     s08:"La contribución por cliente ancla siete agentes",
-    s09:"Contribución, precio y expediente fijan el arranque",
     s11:"El margen por cliente ordena las seis hipótesis",
     s12:"Identifiquemos juntos el potencial de Banco BASE",
     s13:"Casos con retorno de 4 a 7 a 1 en servicios financieros",
@@ -2410,31 +2320,31 @@ window.DATOS={
       {tg:"Agente ancla", nm:"Contribución por cliente", src:[0,1,4], out:0, fr:"Mensual", ow:"Administración y Finanzas con Comercial",
        dl:"Clientes ordenados por contribución, con el origen de cada peso por economía y el costo de servir asignado",
        log:[["00:01","Lee operaciones, saldos e ingresos por cliente y producto"],["00:05","Separa divisas, derivados, crédito y arrendamiento puro"],["00:09","Asigna el costo de servir desde expediente y tiempo de asesor"],["00:13","Clientes con volumen alto y margen bajo","hold"],["00:17","Entrega el tablero ordenado por contribución","ok"]],
-       q:"Depende de la respuesta a la pregunta 01 de la sección 09."},
+       q:"Requiere confirmar en el prediagnóstico: ¿Existe un estado de resultados por cliente que sume sus economías?"},
       {tg:"Mesa", nm:"Precio en divisas", src:[1,0], out:0, fr:"Diaria", ow:"Mercados Financieros y Comercial",
        dl:"Operaciones fuera de banda con el margen cedido, y bandas de precio por segmento",
        log:[["00:01","Compara cada operación con la referencia del momento"],["00:04","Agrupa operaciones por cruce, volumen y perfil de cliente"],["00:08","Mide la dispersión del diferencial por asesor y plaza"],["00:12","Operaciones fuera de banda","hold"],["00:15","Propone bandas por segmento para autorización","ok"]],
-       q:"Depende de la respuesta a la pregunta 02 de la sección 09."},
+       q:"Requiere confirmar en el prediagnóstico: ¿Se mide la dispersión del diferencial cambiario otorgado, por asesor y por plaza?"},
       {tg:"Cumplimiento", nm:"Alta de cliente", src:[3,0], out:2, fr:"Diaria", ow:"Cumplimiento con Operaciones",
        dl:"Expedientes detenidos por antigüedad y valor potencial, y documentos por vencer",
        log:[["00:01","Sigue cada expediente por etapa de alta y de revisión"],["00:04","Registra dónde se detiene y por qué"],["00:08","Estima el tiempo restante hasta la primera operación"],["00:11","Documentos por vencer en los próximos 15 días","hold"],["00:14","Entrega la lista priorizada al equipo","ok"]],
-       q:"Depende de la respuesta a la pregunta 04 de la sección 09."},
+       q:"Requiere confirmar en el prediagnóstico: ¿Cuánto cuesta un expediente, en tiempo y en horas de personal?"},
       {tg:"Comercial", nm:"Cotización no cerrada", src:[1,2], out:0, fr:"Semanal", ow:"Comercial",
        dl:"Venta perdida por motivo y segmento, y clientes que cotizan y dejaron de operar",
        log:[["00:01","Captura cada cotización con su resultado"],["00:04","Registra el diferencial ofrecido y el tiempo de respuesta"],["00:08","Agrupa las pérdidas por motivo y por segmento"],["00:12","Clientes que cotizan y no operan","hold"],["00:15","Entrega la medida de venta perdida por precio y por velocidad","ok"]],
-       q:"Depende de la respuesta a la pregunta 03 de la sección 09."},
+       q:"Requiere confirmar en el prediagnóstico: ¿Se registra la operación cotizada y no cerrada?"},
       {tg:"Red", nm:"Cobertura de asesoría", src:[1,5,0], out:1, fr:"Semanal", ow:"Comercial con Talento, Cultura y Marca",
        dl:"Cobertura por plaza y franja horaria, con dónde sobra y dónde falta capacidad frente a la jornada de 46 horas",
        log:[["00:01","Lee el perfil de operaciones y consultas por hora y por plaza"],["00:05","Cruza con el personal disponible y sus horas efectivas"],["00:09","Aplica la jornada de 46 horas y el registro electrónico"],["00:13","Plazas con capacidad insuficiente en horario pico","hold"],["00:16","Entrega el plan de cobertura por plaza","ok"]],
-       q:"Depende de la respuesta a la pregunta 06 de la sección 09."},
+       q:"Requiere confirmar en el prediagnóstico: ¿La capacidad de atención se planea contra la demanda o contra la plantilla histórica?"},
       {tg:"Crédito", nm:"Exposición sectorial", src:[4,0], out:3, fr:"Semanal", ow:"Riesgos con Crédito",
        dl:"Concentraciones por sector expuesto y acreditados con deterioro incipiente, con el dato que lo sustenta",
        log:[["00:01","Clasifica la cartera por sector, destino de exportación y origen de insumos"],["00:05","Cruza con señales tempranas de pago"],["00:09","Calcula la exposición a aranceles y a la revisión del tratado"],["00:13","Acreditados con deterioro incipiente","hold"],["00:16","Entrega alertas con el dato que las sustenta","ok"]],
-       q:"Depende de la respuesta a la pregunta 05 de la sección 09."},
+       q:"Requiere confirmar en el prediagnóstico: ¿Se mide la concentración por cliente, industria y región contra su contribución?"},
       {tg:"Tesorería", nm:"Cliente en riesgo", src:[0,2], out:3, fr:"Semanal", ow:"Comercial con Administración y Finanzas",
        dl:"Aviso al asesor de las desviaciones relevantes, con el historial de precio y servicio del cliente",
        log:[["00:01","Compara el comportamiento reciente de cada cliente con su patrón"],["00:05","Detecta baja de volumen, operaciones más espaciadas y cambio de cruces"],["00:09","Contrasta con el patrón de su segmento"],["00:12","Clientes con desviación relevante","hold"],["00:15","Avisa al asesor con el historial a la mano","ok"]],
-       q:"Depende de la respuesta a la pregunta 01 de la sección 09."}
+       q:"Requiere confirmar en el prediagnóstico: ¿Existe un estado de resultados por cliente que sume sus economías?"}
     ]
   }
 };
@@ -2460,16 +2370,15 @@ window.LCG={fmt:fmt,mill:mill,S:S,el:el};
 /* ============ índice y ruteo (versión 2.2: cuatro secciones con hilo narrativo) ============
    La portada muestra el texto estándar, cuatro resúmenes no cliqueables y cuatro tarjetas que abren cada sección.
    Cada sección (p1…p4) une varios apartados (plantillas <template id="sNN|op|pp|cx">) y los apila en el orden del relato:
-   1 · de la empresa al mercado, a las oportunidades y a nuestra lectura; 2 · de los retos al detalle y a los datos que los confirman;
+   1 · quién es la empresa, su entorno en la industria y sus oportunidades; 2 · de los retos al detalle;
    3 · del cruce con los pilares a los agentes, al dimensionamiento y al prediagnóstico; 4 · de los casos al método.
    La cabecera de cada sección lleva su frase de hilo (DATOS.hilo.pN) y la ruta de apartados; el pie anticipa la siguiente.
    Los resúmenes de portada se arman aquí a partir de las plantillas op, pp, cx y s13: nunca se escriben dos veces.
    Los hashes antiguos (#s05) abren la sección que contiene ese apartado y bajan hasta él. */
 var PIL=[
- {id:"p1",n:"1",t:"Estatus y oportunidades de su industria",ap:[["s02","1.1","Quién es Banco BASE"],["s04","1.2","Trayectoria"],
-   ["s05","1.3","Portafolio y geografía"],["s06","1.4","Frente a su competencia"],["s03","1.5","Entorno 2026"],["op","1.6","Oportunidades"],["s01","1.7","Nuestra lectura"]]},
- {id:"p2",n:"2",t:"Pain points identificados",ap:[["pp","2.1","Los retos de Banco BASE"],["s07","2.2","Cada reto en detalle"],
-   ["s09","2.3","Lo que confirman sus datos"]]},
+ {id:"p1",n:"1",t:"Estatus y oportunidades de su industria",ap:[["s02","1.1","¿Quién es Banco BASE?"],["s04","1.1","¿Quién es Banco BASE?"],
+   ["s05","1.1","¿Quién es Banco BASE?"],["s06","1.2","Entorno en la industria"],["s03","1.2","Entorno en la industria"],["op","1.3","Oportunidades"]]},
+ {id:"p2",n:"2",t:"Pain points identificados",ap:[["pp","2.1","Los retos de Banco BASE"],["s07","2.2","Cada reto en detalle"]]},
  {id:"p3",n:"3",t:"Palancas de valor",ap:[["cx","3.1","Cruce con los cuatro pilares"],["s08","3.2","Agentes de IA"],
    ["s11","3.3","Cómo se dimensiona"],["s12","3.4","Prediagnóstico"]]},
  {id:"p4",n:"4",t:"Experiencia en su industria y casos de éxito",ap:[["s13","4.1","Casos de éxito"],["s14","4.2","Método y fuentes"]]},
@@ -2484,7 +2393,7 @@ SEC.forEach(function(s,i){
   var b=document.createElement("button");
   b.type="button"; b.className="card-i"+(s.id==="cta"?" cta":"");
   var d=s.id==="cta"?((D.indice||{}).cta||"Del análisis al prediagnóstico, con la información de la compañía"):"";
-  var k=s.id==="cta"?"":'<span class="k">'+s.ap.length+' apartados</span>';
+  var k=s.id==="cta"?"":'<span class="k">'+uniq(s.ap).length+(uniq(s.ap).length===1?' apartado':' apartados')+'</span>';
   b.innerHTML='<span class="n">'+s.n+'</span><span class="t">'+s.t+'</span>'+(d?'<span class="d">'+d+'</span>':'')+k;
   b.addEventListener("click",function(){go(i,true);});
   idx.appendChild(b);
@@ -2527,6 +2436,8 @@ function logos(){
     if(!im.getAttribute("src")) im.setAttribute("src", m[parseInt(im.getAttribute("data-cpn"),10)]||"");
   });
 }
+/* un apartado puede unir varias plantillas (1.1 = s02 + s04 + s05): la ruta muestra un paso por número */
+function uniq(ap){ var v={}; return ap.filter(function(a){ if(!a[1]||v[a[1]]) return false; v[a[1]]=1; return true; }); }
 function toHub(push){
   cur=-1; view.style.display="none"; hub.style.display="block"; slot.innerHTML="";
   if(push) history.pushState({},"","#"); window.scrollTo(0,0);
@@ -2540,7 +2451,7 @@ function go(i,push,ancla){
     var hd=document.createElement("div"), hl=(D.hilo||{})[P.id]||""; hd.className="pv-head";
     hd.innerHTML='<div class="wrap"><span class="pv-n num">'+P.n+'</span><div class="pv-t"><span class="pv-k">Sección '+P.n+' de 4</span><h2 tabindex="-1">'+P.t+'</h2></div>'+
       (hl?'<p class="pv-hilo">'+hl+'</p>':'')+
-      '<nav class="pv-sub" aria-label="Ruta de la sección"><ol style="--np:'+P.ap.length+'">'+P.ap.map(function(a,k){return '<li><button type="button" data-a="'+a[0]+'"><b class="num">'+a[1]+'</b><span>'+a[2]+'</span></button></li>';}).join("")+'</ol></nav></div>';
+      '<nav class="pv-sub" aria-label="Ruta de la sección"><ol style="--np:'+uniq(P.ap).length+'">'+uniq(P.ap).map(function(a,k){return '<li><button type="button" data-a="'+a[0]+'"><b class="num">'+a[1]+'</b><span>'+a[2]+'</span></button></li>';}).join("")+'</ol></nav></div>';
     slot.appendChild(hd);
     each(".pv-sub button",function(b){ b.addEventListener("click",function(){ var t=el("ap-"+b.getAttribute("data-a")); if(t) t.scrollIntoView({behavior:"smooth",block:"start"}); }); },hd);
   }
@@ -2595,6 +2506,7 @@ document.addEventListener("keydown",function(e){
 function route(){
   var h=(location.hash||"").replace("#",""), i=-1, an=null;
   SEC.forEach(function(s,k){ if(s.id===h) i=k; else s.ap.forEach(function(a){ if(a[0]===h&&a[1]){ i=k; an=h; } }); });
+  if(i<0){ var R={s01:"p1",s09:"p2",s10:"p3"}; SEC.forEach(function(s,k){ if(s.id===R[h]) i=k; }); }
   if(i>=0) go(i,false,an); else toHub(false);
 }
 window.addEventListener("hashchange",route);
